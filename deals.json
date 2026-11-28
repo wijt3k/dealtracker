@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T15:20:42.441423+00:00",
-  "total": 293,
+  "updated_at": "2026-11-28T19:29:04.685085+00:00",
+  "total": 300,
   "deals": [
     {
       "id": "179f82374d12",
@@ -1178,6 +1178,21 @@
         }
       ],
       "approved_at": "23-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
+      "id": "94d0798c875c",
+      "title": "Asus V16 Gaming V3607VH-RP067W 16 inch WUXGA laptop (Intel Core 5 210H processor tot 4,8 GHz, 16 GB DDR5, 512 GB SSD, RTX 5050 8 GB GDDR7 Windows 11 Home) - toetsenbord AZERTY",
+      "price": 855.63,
+      "original_price": 1204.59,
+      "discount_percent": 28,
+      "category": "laptops",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B09BJPTD82?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/714aHf-jbrL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-11-28T19:06:01.990708+00:00",
+      "approved_at": "28-11-2026 20:29",
       "auto_approved": true
     },
     {
@@ -3020,6 +3035,33 @@
         }
       ],
       "approved_at": "27-11-2026 12:41",
+      "auto_approved": true
+    },
+    {
+      "id": "4b1a76670f22",
+      "title": "Garmin VENU 2 010-02430-11 Smartwatch",
+      "price": 170.11,
+      "original_price": 299.9,
+      "discount_percent": 43,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B091ZXYQXF?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/714uRc8FBWL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-11-28T19:17:16.657206+00:00",
+      "price_history": [
+        {
+          "price": 173.28,
+          "original_price": null,
+          "scraped_at": "2026-11-23T11:00:18.577506+00:00"
+        },
+        {
+          "price": 170.11,
+          "original_price": 299.9,
+          "scraped_at": "2026-11-28T19:00:29.392529+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
       "auto_approved": true
     },
     {
@@ -6476,6 +6518,21 @@
       "auto_approved": true
     },
     {
+      "id": "adde7f42b2bd",
+      "title": "HP Laptop, 15,6 inch FHD, AMD Ryzen 5, 16 GB RAM, 512 GB SSD",
+      "price": 622.5,
+      "original_price": 825.0,
+      "discount_percent": 24,
+      "category": "laptops",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GMRL7Q32?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71ku0wI5+BL._AC_SX300_SY300_QL70_ML2_.jpg",
+      "found_at": "2026-11-28T19:04:14.609758+00:00",
+      "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
       "id": "e4eeb1f6a342",
       "title": "Apple Mac mini M4 (10/10) 16GB/512GB",
       "price": 1098.0,
@@ -8043,6 +8100,43 @@
       "auto_approved": true
     },
     {
+      "id": "bd35ef85bdb6",
+      "title": "Philips 3000-serie Airfryer NA342/00",
+      "price": 76.0,
+      "original_price": 129.36,
+      "discount_percent": 41,
+      "category": "huishouden",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/philips-3000-serie-airfryer-na342-00-r-22181",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2107386_0d29cf97-5165-4f7d-8a84-251c5002fd9c.jpg?v=1794906974",
+      "found_at": "2026-11-27T15:23:45.122173+00:00",
+      "price_history": [
+        {
+          "price": 92.0,
+          "original_price": 138.43,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 88.0,
+          "original_price": 141.72,
+          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
+        },
+        {
+          "price": 81.0,
+          "original_price": 130.42,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 76.0,
+          "original_price": 129.36,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
       "id": "2139fe1446a5",
       "title": "SteelSeries Apex Pro Gaming Toetsenbord AZERTY",
       "price": 102.0,
@@ -8291,6 +8385,33 @@
       "auto_approved": true
     },
     {
+      "id": "e03869016eaa",
+      "title": "Tefal Care For You First YT2020",
+      "price": 232.0,
+      "original_price": 344.34,
+      "discount_percent": 32,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/tefal-care-for-you-first-yt2020-r-22587",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2056358_9b8cdd6d-4bd4-43c4-b299-56e8831d7b11.jpg?v=1795786456",
+      "found_at": "2026-11-28T19:24:38.057464+00:00",
+      "price_history": [
+        {
+          "price": 246.0,
+          "original_price": 344.34,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 232.0,
+          "original_price": 344.34,
+          "scraped_at": "2026-11-28T19:00:29.392529+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
       "id": "4171a80d2156",
       "title": "Playseat Challenge DD F1 Edition",
       "price": 256.0,
@@ -8466,6 +8587,33 @@
         }
       ],
       "approved_at": "28-11-2026 12:55",
+      "auto_approved": true
+    },
+    {
+      "id": "a93dc518de89",
+      "title": "Karcher 5 Comfort Premium Home *EU",
+      "price": 313.0,
+      "original_price": 442.05,
+      "discount_percent": 29,
+      "category": "huishouden",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/karcher-5-comfort-premium-home-eu-r-22609",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/images_4bac8586-690a-4c3d-8775-4e65210f6236.jpg?v=1795786576",
+      "found_at": "2026-11-28T19:24:24.032069+00:00",
+      "price_history": [
+        {
+          "price": 332.0,
+          "original_price": 442.05,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 313.0,
+          "original_price": 442.05,
+          "scraped_at": "2026-11-28T19:00:29.392529+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
       "auto_approved": true
     },
     {
@@ -8682,6 +8830,83 @@
       "auto_approved": true
     },
     {
+      "id": "981fbd607026",
+      "title": "Lenovo IdeaPad 1 15IJL7 Laptop, 15,6 inch, Full HD (Intel Celeron N4500, 4 GB RAM, 128 GB eMMC, Intel UHD Graphics, Windows 11 in S-modus, Microsoft 365 Personal) Frans AZERTY-toetsenbord - Grijs",
+      "price": 265.53,
+      "original_price": 379.66,
+      "discount_percent": 30,
+      "category": "laptops",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0D9YV1R7B?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71pRi6EX0AL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-11-28T19:02:11.255792+00:00",
+      "price_history": [
+        {
+          "price": 850.59,
+          "original_price": null,
+          "scraped_at": "2026-09-03T06:01:00.223528+00:00"
+        },
+        {
+          "price": 836.64,
+          "original_price": null,
+          "scraped_at": "2026-09-10T14:00:49.275507+00:00"
+        },
+        {
+          "price": 833.16,
+          "original_price": null,
+          "scraped_at": "2026-09-18T10:01:00.048649+00:00"
+        },
+        {
+          "price": 805.78,
+          "original_price": null,
+          "scraped_at": "2026-09-23T14:01:11.013987+00:00"
+        },
+        {
+          "price": 810.32,
+          "original_price": null,
+          "scraped_at": "2026-09-29T06:00:25.977626+00:00"
+        },
+        {
+          "price": 808.05,
+          "original_price": null,
+          "scraped_at": "2026-10-04T18:00:55.208513+00:00"
+        },
+        {
+          "price": 821.53,
+          "original_price": null,
+          "scraped_at": "2026-10-10T06:01:04.522427+00:00"
+        },
+        {
+          "price": 232.47,
+          "original_price": null,
+          "scraped_at": "2026-10-15T10:00:51.402552+00:00"
+        },
+        {
+          "price": 261.17,
+          "original_price": null,
+          "scraped_at": "2026-10-26T07:01:15.632419+00:00"
+        },
+        {
+          "price": 255.71,
+          "original_price": null,
+          "scraped_at": "2026-10-31T07:01:36.980537+00:00"
+        },
+        {
+          "price": 271.23,
+          "original_price": null,
+          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
+        },
+        {
+          "price": 265.53,
+          "original_price": null,
+          "scraped_at": "2026-11-10T15:00:14.888515+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
       "id": "dee600d56f07",
       "title": "Lenovo Tab Plus 8 GB 128 GB + sleeve",
       "price": 208.0,
@@ -8813,6 +9038,68 @@
         }
       ],
       "approved_at": "28-11-2026 16:20",
+      "auto_approved": true
+    },
+    {
+      "id": "95a5c28b0204",
+      "title": "Philips TAB6100",
+      "price": 158.0,
+      "original_price": 239.8,
+      "discount_percent": 34,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/philips-tab6100-r-21873",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2211542.jpg?v=1794297789",
+      "found_at": "2026-11-27T15:23:47.842595+00:00",
+      "price_history": [
+        {
+          "price": 167.0,
+          "original_price": 227.48,
+          "scraped_at": "2026-11-13T07:00:25.683994+00:00"
+        },
+        {
+          "price": 166.0,
+          "original_price": 227.32,
+          "scraped_at": "2026-11-15T07:00:23.184352+00:00"
+        },
+        {
+          "price": 203.0,
+          "original_price": 229.46,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 197.0,
+          "original_price": 226.28,
+          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
+        },
+        {
+          "price": 203.0,
+          "original_price": 228.17,
+          "scraped_at": "2026-11-20T07:00:36.808407+00:00"
+        },
+        {
+          "price": 180.0,
+          "original_price": 229.25,
+          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
+        },
+        {
+          "price": 171.0,
+          "original_price": 224.87,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 168.0,
+          "original_price": 236.72,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 158.0,
+          "original_price": 237.68,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
       "auto_approved": true
     },
     {
@@ -9192,6 +9479,33 @@
       "auto_approved": true
     },
     {
+      "id": "a5d9cd694767",
+      "title": "American Tourister Soundbox Spinner 77 cm TSA Exp Golden Yel",
+      "price": 105.0,
+      "original_price": 165.74,
+      "discount_percent": 36,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/american-tourister-soundbox-spinner-77-cm-tsa-exp-golden-yel-r-22584",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1019739.jpg?v=1795786445",
+      "found_at": "2026-11-28T19:24:14.655661+00:00",
+      "price_history": [
+        {
+          "price": 111.0,
+          "original_price": 165.74,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 105.0,
+          "original_price": 165.74,
+          "scraped_at": "2026-11-28T19:00:29.392529+00:00"
+        }
+      ],
+      "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
       "id": "3ba9cde4ee49",
       "title": "Dell U2422H",
       "price": 183.0,
@@ -9220,83 +9534,6 @@
           "scraped_at": "2026-11-22T07:00:52.104870+00:00"
         }
       ],
-      "approved_at": "26-11-2026 20:40",
-      "auto_approved": true
-    },
-    {
-      "id": "1a169b5adb3e",
-      "title": "Smartphone Nubia P780F02-BK 6,78\" Octa Core 8 GB RAM 256 GB Nero",
-      "price": 140.45,
-      "original_price": 213.67,
-      "discount_percent": 34,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FMJWVMJQ?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71yHLsAPFUL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-26T19:10:56.910147+00:00",
-      "price_history": [
-        {
-          "price": 165.01,
-          "original_price": 199.99,
-          "scraped_at": "2026-07-28T18:00:22.963121+00:00"
-        },
-        {
-          "price": 171.53,
-          "original_price": 199.99,
-          "scraped_at": "2026-08-05T06:00:29.942945+00:00"
-        },
-        {
-          "price": 173.66,
-          "original_price": 199.97,
-          "scraped_at": "2026-08-11T14:00:59.142529+00:00"
-        },
-        {
-          "price": 168.79,
-          "original_price": 199.99,
-          "scraped_at": "2026-08-16T18:00:31.439856+00:00"
-        },
-        {
-          "price": 166.58,
-          "original_price": 199.97,
-          "scraped_at": "2026-08-24T06:00:50.370947+00:00"
-        },
-        {
-          "price": 164.79,
-          "original_price": 199.97,
-          "scraped_at": "2026-09-11T14:00:28.277700+00:00"
-        },
-        {
-          "price": 162.14,
-          "original_price": 198.0,
-          "scraped_at": "2026-10-08T18:00:35.350218+00:00"
-        },
-        {
-          "price": 166.95,
-          "original_price": 210.17,
-          "scraped_at": "2026-10-18T10:00:20.300303+00:00"
-        },
-        {
-          "price": 140.45,
-          "original_price": 213.67,
-          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
-        }
-      ],
-      "approved_at": "26-11-2026 20:40",
-      "auto_approved": true
-    },
-    {
-      "id": "ed37a883146f",
-      "title": "Magimix Nespresso Essenza Mini Zwart",
-      "price": 41.0,
-      "original_price": 69.0,
-      "discount_percent": 40,
-      "category": "huishouden",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/magimix-nespresso-essenza-mini-zwart-r-22435",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1843817_3950e051-5607-4c32-9b2a-f60902417229.jpg?v=1795511331",
-      "found_at": "2026-11-26T19:35:24.883327+00:00",
       "approved_at": "26-11-2026 20:40",
       "auto_approved": true
     }
