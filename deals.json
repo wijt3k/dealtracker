@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T11:21:12.860499+00:00",
-  "total": 291,
+  "updated_at": "2026-12-01T15:17:49.768711+00:00",
+  "total": 294,
   "deals": [
     {
       "id": "c725d156c2bd",
@@ -9340,6 +9340,68 @@
         }
       ],
       "approved_at": "01-12-2026 12:21",
+      "auto_approved": true
+    },
+    {
+      "id": "0230e02998fb",
+      "title": "Garmin vívoactive 6 GPS - 42mm - Amazon Exclusive Smartwatch",
+      "price": 218.41,
+      "original_price": 259.12,
+      "discount_percent": 15,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FQ5XDGZ8?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71PfZr6npOL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-01T15:07:31.542518+00:00",
+      "approved_at": "01-12-2026 16:17",
+      "auto_approved": true
+    },
+    {
+      "id": "83a173352de0",
+      "title": "JBL Live Beam 4, Draadloze Oordopjes met Bluetooth, Champagne",
+      "price": 103.32,
+      "original_price": 126.0,
+      "discount_percent": 18,
+      "category": "audio",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GSCTVSQJ?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61SZlRVuhwL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-01T15:04:41.528155+00:00",
+      "price_history": [
+        {
+          "price": 113.16,
+          "original_price": 138.0,
+          "scraped_at": "2026-11-06T07:00:23.469031+00:00"
+        },
+        {
+          "price": 109.06,
+          "original_price": 133.0,
+          "scraped_at": "2026-11-21T07:00:27.766321+00:00"
+        },
+        {
+          "price": 103.32,
+          "original_price": 126.0,
+          "scraped_at": "2026-12-01T15:00:10.630444+00:00"
+        }
+      ],
+      "approved_at": "01-12-2026 16:17",
+      "auto_approved": true
+    },
+    {
+      "id": "acc2c3490a5f",
+      "title": "ASUS Vivobook 14 X1407QA-LYO84W - 14 inch - WUXGA 1920x1200 60Hz Laptop (Snapdragon X X1-26-100 tot 2,97GHz, LPDDR5X 16GB, 512GB SSD, Windows 11 Home) - AZERTY toetsenbord - zonder oplader",
+      "price": 761.45,
+      "original_price": 803.06,
+      "discount_percent": 5,
+      "category": "laptops",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0999KGC3M?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61d0yKv3heL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-01T15:01:42.663892+00:00",
+      "approved_at": "01-12-2026 16:17",
       "auto_approved": true
     }
   ]
