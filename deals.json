@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T07:32:42.463250+00:00",
-  "total": 300,
+  "updated_at": "2026-12-02T07:33:18.169070+00:00",
+  "total": 293,
   "deals": [
     {
       "id": "c725d156c2bd",
@@ -914,21 +914,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1498303271_89062846-2397-444b-994e-ed2df1296ff3.jpg?v=1795429339",
       "found_at": "2026-11-23T19:24:36.827535+00:00",
       "approved_at": "23-11-2026 20:29",
-      "auto_approved": true
-    },
-    {
-      "id": "66bb5330d3e5",
-      "title": "Samsung Watch Ultra Lte Smartwatch One Size",
-      "price": 220.81,
-      "original_price": 414.99,
-      "discount_percent": 46,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0D4DXJGTN?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51up0OZWcBL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-28T07:21:07.353698+00:00",
-      "approved_at": "28-11-2026 08:33",
       "auto_approved": true
     },
     {
@@ -1978,33 +1963,6 @@
       "auto_approved": true
     },
     {
-      "id": "9dd624401fa8",
-      "title": "Nothing Phone (2a) Plus 12+256GB - Handy ohne vertrag mit 50-MP-Frontkamera, 50-W-Schnellladefunktion, OS 2.6 - Grau",
-      "price": 291.92,
-      "original_price": 469.0,
-      "discount_percent": 37,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0D95SK41T?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/81wCjPXM7lL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-28T07:11:51.515359+00:00",
-      "price_history": [
-        {
-          "price": 246.62,
-          "original_price": null,
-          "scraped_at": "2026-09-19T14:01:11.915823+00:00"
-        },
-        {
-          "price": 291.92,
-          "original_price": 469.0,
-          "scraped_at": "2026-11-28T07:00:20.951912+00:00"
-        }
-      ],
-      "approved_at": "28-11-2026 08:33",
-      "auto_approved": true
-    },
-    {
       "id": "ea04704c76c7",
       "title": "Dreame L40 Ultra AE",
       "price": 353.0,
@@ -2039,21 +1997,6 @@
         }
       ],
       "approved_at": "23-11-2026 20:29",
-      "auto_approved": true
-    },
-    {
-      "id": "7416f5fe5e99",
-      "title": "Oral-B iO Series 6N Duo Pack Zwart + Roze",
-      "price": 155.0,
-      "original_price": 277.84,
-      "discount_percent": 44,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/oral-b-io-series-6n-duo-pack-zwart-roze-r-21960",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1797614_482db392-12c3-4d0f-817f-ddcc205ba9f9.jpg?v=1794211821",
-      "found_at": "2026-11-13T07:32:42.913479+00:00",
-      "approved_at": "13-11-2026 08:37",
       "auto_approved": true
     },
     {
@@ -3387,48 +3330,6 @@
       "auto_approved": true
     },
     {
-      "id": "25201db764a9",
-      "title": "Tefal Easy Fry & Grill Dual EY905B XXL",
-      "price": 79.0,
-      "original_price": 145.04,
-      "discount_percent": 45,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/tefal-easy-fry-grill-dual-ey905b-xxl-r-22097",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1967160.jpg?v=1794906684",
-      "found_at": "2026-11-18T19:30:44.718721+00:00",
-      "price_history": [
-        {
-          "price": 100.0,
-          "original_price": 147.04,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 94.0,
-          "original_price": 147.04,
-          "scraped_at": "2026-11-18T15:00:16.313437+00:00"
-        },
-        {
-          "price": 90.0,
-          "original_price": 146.19,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 82.0,
-          "original_price": 141.94,
-          "scraped_at": "2026-11-20T07:00:36.808407+00:00"
-        },
-        {
-          "price": 79.0,
-          "original_price": 145.04,
-          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
-        }
-      ],
-      "approved_at": "23-11-2026 20:29",
-      "auto_approved": true
-    },
-    {
       "id": "e79a7311d4aa",
       "title": "Dyson V16 Piston Animal",
       "price": 527.0,
@@ -3441,43 +3342,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2215588_84024df7-954e-46ce-8e0c-2d71d317bbdc.jpg?v=1795786469",
       "found_at": "2026-11-28T11:50:46.396971+00:00",
       "approved_at": "28-11-2026 12:55",
-      "auto_approved": true
-    },
-    {
-      "id": "3bb3a495e2da",
-      "title": "Meliconi HP Easy Digital Bundle, 2 draadloze stereo tv-headsets, 100% digitaal, met analoog/digitale audio-ingang en dimensionale zenderbasis zwart",
-      "price": 55.8,
-      "original_price": 105.89,
-      "discount_percent": 47,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B085J9MBR1?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71eCFzAV5xL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-28T07:14:41.728560+00:00",
-      "price_history": [
-        {
-          "price": 53.74,
-          "original_price": 104.88,
-          "scraped_at": "2026-10-30T07:01:08.177435+00:00"
-        },
-        {
-          "price": 53.83,
-          "original_price": 66.66,
-          "scraped_at": "2026-11-10T15:00:14.888515+00:00"
-        },
-        {
-          "price": 55.54,
-          "original_price": 63.75,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 55.8,
-          "original_price": 105.89,
-          "scraped_at": "2026-11-28T07:00:20.951912+00:00"
-        }
-      ],
-      "approved_at": "28-11-2026 08:33",
       "auto_approved": true
     },
     {
@@ -4165,21 +4029,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2139926_77d82512-3706-4a37-9384-2ba7c9709729.jpg?v=1795786354",
       "found_at": "2026-11-28T11:50:57.123208+00:00",
       "approved_at": "28-11-2026 12:55",
-      "auto_approved": true
-    },
-    {
-      "id": "26e46aab080c",
-      "title": "Google Pixel 9, 128GB, Obsidian (Refurbished)",
-      "price": 372.44,
-      "original_price": 536.89,
-      "discount_percent": 30,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FC2ND3GM?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/21b9n2fYBkL._AC_QL70_ML2_.jpg",
-      "found_at": "2026-11-28T07:12:48.392096+00:00",
-      "approved_at": "28-11-2026 08:33",
       "auto_approved": true
     },
     {
@@ -5305,21 +5154,6 @@
         }
       ],
       "approved_at": "19-11-2026 08:44",
-      "auto_approved": true
-    },
-    {
-      "id": "23163deffa45",
-      "title": "Polar VANTAGE M3 BEIGE/GOLD S-L",
-      "price": 245.0,
-      "original_price": 370.01,
-      "discount_percent": 33,
-      "category": "wearables",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/polar-vantage-m3-beige-gold-s-l-r-21992",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2115071_94ef5bb0-25e9-40ca-9ef6-ab5083173d4b.jpg?v=1794211849",
-      "found_at": "2026-11-13T07:32:46.200924+00:00",
-      "approved_at": "13-11-2026 08:37",
       "auto_approved": true
     },
     {
