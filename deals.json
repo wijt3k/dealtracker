@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T07:33:18.169070+00:00",
-  "total": 293,
+  "updated_at": "2026-12-02T11:35:34.610748+00:00",
+  "total": 300,
   "deals": [
     {
       "id": "c725d156c2bd",
@@ -1685,6 +1685,53 @@
       "auto_approved": true
     },
     {
+      "id": "1e7fdf7040c7",
+      "title": "Apple Watch Series 10 42mm Zwart Sportband S/M",
+      "price": 339.0,
+      "original_price": 539.43,
+      "discount_percent": 37,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-series-10-42mm-zwart-sportband-s-m-r-22169",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2093467_a1a2faef-8e48-472d-817c-2be8b491405e.jpg?v=1794906921",
+      "found_at": "2026-12-02T11:30:29.154783+00:00",
+      "price_history": [
+        {
+          "price": 584.0,
+          "original_price": null,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 421.0,
+          "original_price": 462.17,
+          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
+        },
+        {
+          "price": 407.0,
+          "original_price": 459.67,
+          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
+        },
+        {
+          "price": 360.0,
+          "original_price": 481.59,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 367.0,
+          "original_price": 442.33,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 339.0,
+          "original_price": 539.43,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "f81d682c568b",
       "title": "Inventum GF800HLD",
       "price": 44.0,
@@ -1876,6 +1923,48 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1955229_cb771fdd-55a1-49d1-a86f-50971adee476.jpg?v=1795511357",
       "found_at": "2026-11-24T15:18:54.461205+00:00",
       "approved_at": "24-11-2026 16:23",
+      "auto_approved": true
+    },
+    {
+      "id": "a1241769d876",
+      "title": "AEG AL51A3LDB ANIMAL 5000",
+      "price": 84.0,
+      "original_price": 168.0,
+      "discount_percent": 50,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/aeg-al51a3ldb-animal-5000-r-21963",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2153057.jpg?v=1794297789",
+      "found_at": "2026-12-02T11:30:29.152227+00:00",
+      "price_history": [
+        {
+          "price": 137.0,
+          "original_price": 149.83,
+          "scraped_at": "2026-11-12T11:00:18.867039+00:00"
+        },
+        {
+          "price": 132.0,
+          "original_price": 168.0,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 124.0,
+          "original_price": 168.0,
+          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
+        },
+        {
+          "price": 114.0,
+          "original_price": 168.0,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 84.0,
+          "original_price": 168.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -3081,6 +3170,21 @@
       "auto_approved": true
     },
     {
+      "id": "98542b658c8c",
+      "title": "Apple MacBook Pro 14 M5 16/1TB Zwart AZERTY",
+      "price": 1820.0,
+      "original_price": 2122.65,
+      "discount_percent": 14,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-macbook-pro-14-m5-16-1tb-zwart-azerty-r-22621",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2224525.jpg?v=1796035786",
+      "found_at": "2026-12-02T11:30:29.154064+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "59b6f845458b",
       "title": "Sitecom MacBook Pro Multiport Hub 6 in 2 Zwart",
       "price": 41.0,
@@ -3115,6 +3219,53 @@
         }
       ],
       "approved_at": "20-11-2026 12:33",
+      "auto_approved": true
+    },
+    {
+      "id": "f2b7a907408f",
+      "title": "Braun MultiFry 5 HF5073 3-in-1",
+      "price": 127.0,
+      "original_price": 219.0,
+      "discount_percent": 42,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/braun-multifry-5-hf5073-3-in-1-r-22089",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2176129.jpg?v=1794906652",
+      "found_at": "2026-12-02T11:30:31.658375+00:00",
+      "price_history": [
+        {
+          "price": 109.0,
+          "original_price": 124.0,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 175.0,
+          "original_price": 199.85,
+          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
+        },
+        {
+          "price": 169.0,
+          "original_price": 199.85,
+          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
+        },
+        {
+          "price": 186.0,
+          "original_price": 219.0,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 175.0,
+          "original_price": 219.0,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 127.0,
+          "original_price": 219.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -3762,6 +3913,33 @@
       "auto_approved": true
     },
     {
+      "id": "f4d8576f7f43",
+      "title": "TCL Tab A1 plus NXTPAPER Android tablet 12,2 inch 2.4K 120Hz 6+256GB met T-Pen 2 en cover Octa-Core AI 10000mAh 4 luidsprekers Unibody metaal voor werk en vrije tijd",
+      "price": 323.99,
+      "original_price": 476.73,
+      "discount_percent": 32,
+      "category": "tablets",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0HFJ3KSZY?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/51h7jTpr3mL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-02T11:05:48.282706+00:00",
+      "price_history": [
+        {
+          "price": 361.94,
+          "original_price": 380.99,
+          "scraped_at": "2026-10-15T10:00:51.402552+00:00"
+        },
+        {
+          "price": 323.99,
+          "original_price": 476.73,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "cd33c12b9d78",
       "title": "BaByliss BaByliss Super-X Metal Tondeuse E991E",
       "price": 54.0,
@@ -3789,6 +3967,21 @@
       "image": "https://m.media-amazon.com/images/I/81Q-TkzTRjL._AC_SY300_SX300_QL70_ML2_.jpg",
       "found_at": "2026-11-28T11:02:50.365078+00:00",
       "approved_at": "28-11-2026 12:55",
+      "auto_approved": true
+    },
+    {
+      "id": "a58174148db1",
+      "title": "Acer Predator Orion 3000 665 I76061G",
+      "price": 1285.0,
+      "original_price": 1549.0,
+      "discount_percent": 17,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-predator-orion-3000-665-i76061g-r-22578",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2194110.jpg?v=1795786433",
+      "found_at": "2026-12-02T11:30:29.152140+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -3900,6 +4093,33 @@
         }
       ],
       "approved_at": "24-11-2026 08:45",
+      "auto_approved": true
+    },
+    {
+      "id": "dee5940642e4",
+      "title": "Acer Chromebook Plus 514 CB514-6HT-3689 QWERTY",
+      "price": 337.0,
+      "original_price": 495.0,
+      "discount_percent": 31,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-chromebook-plus-514-cb514-6ht-3689-qwerty-r-22424",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2195397_c3b022e6-1f5b-44b2-9afc-afcbe8a1b7ad.jpg?v=1795429408",
+      "found_at": "2026-12-02T11:30:29.151682+00:00",
+      "price_history": [
+        {
+          "price": 371.0,
+          "original_price": 495.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 337.0,
+          "original_price": 495.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -5543,6 +5763,33 @@
       "auto_approved": true
     },
     {
+      "id": "d7cac8bef1c7",
+      "title": "Asus Vivobook 15 X1504ZA-NJ1169W AZERTY",
+      "price": 518.0,
+      "original_price": 695.0,
+      "discount_percent": 25,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/asus-vivobook-15-x1504za-nj1169w-azerty-r-22313",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2020402_78485ce2-40b8-41da-9920-1d752442ba34.jpg?v=1795429197",
+      "found_at": "2026-12-02T11:30:31.656504+00:00",
+      "price_history": [
+        {
+          "price": 569.0,
+          "original_price": 695.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 518.0,
+          "original_price": 695.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "a40c080eb9bc",
       "title": "HP 24-cr0000ng",
       "price": 522.0,
@@ -5659,6 +5906,53 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1961266_f2360a85-0b38-4311-9192-1df7d9d1ea55.jpg?v=1795786392",
       "found_at": "2026-11-28T11:50:46.397783+00:00",
       "approved_at": "28-11-2026 12:55",
+      "auto_approved": true
+    },
+    {
+      "id": "a149be12746a",
+      "title": "Apple Watch Series 11 46mm Zwart Sportband M/L",
+      "price": 306.0,
+      "original_price": 443.11,
+      "discount_percent": 30,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-series-11-46mm-zwart-sportband-m-l-r-22170",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2213427_73f989ee-3d12-4519-b65d-8cb2754eb53e.jpg?v=1794906931",
+      "found_at": "2026-12-02T11:30:31.655540+00:00",
+      "price_history": [
+        {
+          "price": 357.0,
+          "original_price": 424.45,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 346.0,
+          "original_price": 426.16,
+          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
+        },
+        {
+          "price": 324.0,
+          "original_price": 429.42,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 346.0,
+          "original_price": 401.36,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 326.0,
+          "original_price": 432.0,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 306.0,
+          "original_price": 443.11,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -6044,6 +6338,63 @@
       "auto_approved": true
     },
     {
+      "id": "063dabaadfc9",
+      "title": "AEG AL51C2SW CLEAN 5000",
+      "price": 81.0,
+      "original_price": 135.0,
+      "discount_percent": 40,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/aeg-al51c2sw-clean-5000-r-22182",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/873451925.jpg?v=1794906975",
+      "found_at": "2026-12-02T11:30:29.152312+00:00",
+      "price_history": [
+        {
+          "price": 88.0,
+          "original_price": 129.22,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 94.0,
+          "original_price": 130.74,
+          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
+        },
+        {
+          "price": 91.0,
+          "original_price": 125.68,
+          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
+        },
+        {
+          "price": 86.0,
+          "original_price": 129.76,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 85.0,
+          "original_price": 127.65,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 86.0,
+          "original_price": 123.67,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 80.0,
+          "original_price": 123.74,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 81.0,
+          "original_price": 135.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "09d16850885e",
       "title": "Apple Watch Ultra 3 5G 49mm Natural Ocean Band",
       "price": 594.0,
@@ -6105,6 +6456,43 @@
         }
       ],
       "approved_at": "26-11-2026 12:24",
+      "auto_approved": true
+    },
+    {
+      "id": "e0db7d13f95d",
+      "title": "Apple iPad Mini 7 (2024) 128GB Wifi + 5G Paars",
+      "price": 702.0,
+      "original_price": 896.9,
+      "discount_percent": 21,
+      "category": "tablets",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-ipad-mini-7-2024-128gb-wifi-5g-paars-r-22336",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2107013.jpg?v=1795429271",
+      "found_at": "2026-12-02T11:30:29.153620+00:00",
+      "price_history": [
+        {
+          "price": 548.0,
+          "original_price": 669.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 780.0,
+          "original_price": 915.61,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 728.0,
+          "original_price": 880.33,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 702.0,
+          "original_price": 896.9,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -6236,6 +6624,21 @@
         }
       ],
       "approved_at": "26-11-2026 16:34",
+      "auto_approved": true
+    },
+    {
+      "id": "e01881e8db6e",
+      "title": "Apple iPhone 16 Pro 128GB Black Titanium",
+      "price": 676.0,
+      "original_price": 866.29,
+      "discount_percent": 21,
+      "category": "smartphones",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-iphone-16-pro-128gb-black-titanium-r-22467",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2092466_adbc85e1-73d9-4d63-8609-ba18fcdbf33e.jpg?v=1796035654",
+      "found_at": "2026-12-02T11:30:29.153857+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -6714,6 +7117,43 @@
         }
       ],
       "approved_at": "28-11-2026 20:29",
+      "auto_approved": true
+    },
+    {
+      "id": "af59b5c0de8b",
+      "title": "DeLonghi Nespresso CITIZ EN167.W",
+      "price": 86.0,
+      "original_price": 140.09,
+      "discount_percent": 38,
+      "category": "huishouden",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/delonghi-nespresso-citiz-en167-w-r-22450",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2135207.jpg?v=1795511358",
+      "found_at": "2026-12-02T11:30:31.659174+00:00",
+      "price_history": [
+        {
+          "price": 96.0,
+          "original_price": 118.0,
+          "scraped_at": "2026-11-24T15:00:19.842626+00:00"
+        },
+        {
+          "price": 92.0,
+          "original_price": 140.67,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 91.0,
+          "original_price": 140.1,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 86.0,
+          "original_price": 140.09,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -7321,6 +7761,33 @@
       "auto_approved": true
     },
     {
+      "id": "1e3080e32417",
+      "title": "Apple iPad Mini 7 (2024) 128GB Wifi Space Gray",
+      "price": 515.0,
+      "original_price": 670.74,
+      "discount_percent": 23,
+      "category": "tablets",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-ipad-mini-7-2024-128gb-wifi-space-gray-r-22624",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2106919_2bfd6445-cf19-4ded-8175-7abdd4a0f80e.jpg?v=1795786512",
+      "found_at": "2026-12-02T11:30:29.153802+00:00",
+      "price_history": [
+        {
+          "price": 529.0,
+          "original_price": 621.89,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 515.0,
+          "original_price": 670.74,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "ed37a883146f",
       "title": "Magimix Nespresso Essenza Mini Zwart",
       "price": 41.0,
@@ -7333,6 +7800,90 @@
       "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1843817_3950e051-5607-4c32-9b2a-f60902417229.jpg?v=1795511331",
       "found_at": "2026-11-27T07:29:35.628650+00:00",
       "approved_at": "29-11-2026 08:25",
+      "auto_approved": true
+    },
+    {
+      "id": "ba5221d689ee",
+      "title": "Acer Aspire Go 15 AG15-42P-R2GG QWERTY",
+      "price": 407.0,
+      "original_price": 546.0,
+      "discount_percent": 25,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-aspire-go-15-ag15-42p-r2gg-qwerty-r-22332",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180562.jpg?v=1795429258",
+      "found_at": "2026-12-02T11:30:29.151628+00:00",
+      "price_history": [
+        {
+          "price": 447.0,
+          "original_price": 546.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 407.0,
+          "original_price": 546.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "94d21657adc0",
+      "title": "ASUS Vivobook 16 X1605VA-SH2185W",
+      "price": 835.0,
+      "original_price": 1019.0,
+      "discount_percent": 18,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/asus-vivobook-16-x1605va-sh2185w-r-22604",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2179163_7a386c47-2aaf-48ce-a025-72681317ee49.jpg?v=1796115716",
+      "found_at": "2026-12-02T11:30:31.656607+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "6257f220428c",
+      "title": "Acer Connect X6E 5G Router",
+      "price": 161.0,
+      "original_price": 239.58,
+      "discount_percent": 32,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-connect-x6e-5g-router-r-22482",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2046439_0a14cb6d-3446-421a-88f3-b442d5ff1d01.jpg?v=1795511379",
+      "found_at": "2026-12-02T11:30:29.152047+00:00",
+      "price_history": [
+        {
+          "price": 202.0,
+          "original_price": 230.0,
+          "scraped_at": "2026-11-24T15:00:19.842626+00:00"
+        },
+        {
+          "price": 167.0,
+          "original_price": 239.25,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 169.0,
+          "original_price": 234.96,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 165.0,
+          "original_price": 237.67,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 161.0,
+          "original_price": 239.58,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -7455,6 +8006,53 @@
       "auto_approved": true
     },
     {
+      "id": "f556627080b0",
+      "title": "BaByliss Super-X Metal 15 in 1 MT992E",
+      "price": 64.0,
+      "original_price": 101.96,
+      "discount_percent": 37,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/babyliss-super-x-metal-15-in-1-mt992e-r-22509",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1995467_14339851-90ed-431a-97a8-c36a2f6b989f.jpg?v=1796035745",
+      "found_at": "2026-12-02T11:30:31.657152+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "67336fdb784a",
+      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
+      "price": 415.87,
+      "original_price": 549.0,
+      "discount_percent": 24,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22320",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_aceb770b-61ca-4496-ad9e-77bd745ec0a2.jpg?v=1795429223",
+      "found_at": "2026-12-02T11:30:29.151847+00:00",
+      "price_history": [
+        {
+          "price": 324.0,
+          "original_price": 369.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 483.0,
+          "original_price": 549.0,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 415.87,
+          "original_price": 549.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "3b120509d5ec",
       "title": "Samsung Galaxy Watch7 - 44 mm - smartwatch con cinturino sportivo - caucci? - misura del cinturino: M/L - display 3,7 cm (1,47\")",
       "price": 154.99,
@@ -7557,6 +8155,38 @@
       "auto_approved": true
     },
     {
+      "id": "42b3dbb7616d",
+      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
+      "price": 417.69,
+      "original_price": 549.0,
+      "discount_percent": 23,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22295",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_ee8990b8-4bdf-486f-b69c-5a7172145fba.jpg?v=1795429141",
+      "found_at": "2026-12-02T11:30:29.151795+00:00",
+      "price_history": [
+        {
+          "price": 342.0,
+          "original_price": 389.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 483.0,
+          "original_price": 549.0,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 417.69,
+          "original_price": 549.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "7e41475563cd",
       "title": "Samsung X520 Galaxy Tab S10 FE 10.9\", Wi-Fi, 128GB 8GB Ram, Zilver",
       "price": 392.96,
@@ -7569,6 +8199,83 @@
       "image": "https://m.media-amazon.com/images/I/41afPFR9qXL._AC_SX300_SY300_QL70_ML2_.jpg",
       "found_at": "2026-11-30T19:04:25.826206+00:00",
       "approved_at": "30-11-2026 20:25",
+      "auto_approved": true
+    },
+    {
+      "id": "8be410be78ac",
+      "title": "Apple AirPods Max 2 Sterrenlicht",
+      "price": 454.0,
+      "original_price": 585.05,
+      "discount_percent": 22,
+      "category": "audio",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-airpods-max-2-sterrenlicht-r-22718",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1015233425_05c3eeb5-d386-446d-b363-65c95507a053.jpg?v=1796115797",
+      "found_at": "2026-12-02T11:30:29.153180+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "2db4a8827011",
+      "title": "De'Longhi Essenza Mini EN85.B",
+      "price": 60.0,
+      "original_price": 93.53,
+      "discount_percent": 35,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/delonghi-essenza-mini-en85-b-r-22497",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2132534_47b8760e-5aba-4bd6-a205-150b1f3748c3.jpg?v=1795786344",
+      "found_at": "2026-12-02T11:30:31.658849+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "94964e3329a0",
+      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
+      "price": 424.06,
+      "original_price": 549.0,
+      "discount_percent": 22,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22352",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_6f268a02-e5cf-4e4d-a972-0b39b7845c07.jpg?v=1795429317",
+      "found_at": "2026-12-02T11:30:29.151898+00:00",
+      "price_history": [
+        {
+          "price": 351.0,
+          "original_price": 399.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 483.0,
+          "original_price": 549.0,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 424.06,
+          "original_price": 549.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "52d2bd6c7b85",
+      "title": "DJI Osmo Pocket 4 Creator Combo",
+      "price": 465.0,
+      "original_price": 593.04,
+      "discount_percent": 21,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/dji-osmo-pocket-4-creator-combo-r-22502",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/299755621_90dbf31c-4a77-43bc-841e-2de0bdbc2963.jpg?v=1796035722",
+      "found_at": "2026-12-02T11:30:31.659760+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -7711,6 +8418,43 @@
       "auto_approved": true
     },
     {
+      "id": "2e4ea6a3bc30",
+      "title": "Braun NEVO15000C Zilver",
+      "price": 394.0,
+      "original_price": 509.0,
+      "discount_percent": 22,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/braun-nevo15000c-zilver-r-22319",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/818987317_1c38a624-bddb-4a07-a591-537bca41e87a.jpg?v=1795429218",
+      "found_at": "2026-12-02T11:30:31.658457+00:00",
+      "price_history": [
+        {
+          "price": 332.0,
+          "original_price": 406.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 327.0,
+          "original_price": 451.5,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 409.0,
+          "original_price": 511.75,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 394.0,
+          "original_price": 509.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "cdaef42ecacc",
       "title": "Amazfit T-Rex 3 Pro Outdoor Smartwatch 48mm, Saffier AMOLED-display, Ti-bezel, GPS, Offline-kaarten, 25 dagen batterij, Ingebouwde zaklamp, 10 ATM waterbestendig, 180+ sportmodi, voor Android & iPhone",
       "price": 235.57,
@@ -7778,6 +8522,21 @@
       "auto_approved": true
     },
     {
+      "id": "00966f172f78",
+      "title": "Motorola Moto G77 (8/256 GB, camera 108 + 8 MP + flikkersensor, display 6,78 inch POLED 120 Hz, 5100 mAh, MediaTek Dimensity 6400, Android 16), Shaded Spruce",
+      "price": 218.46,
+      "original_price": 299.0,
+      "discount_percent": 26,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GKGH7CKL?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/81TTvAHC-fL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-02T11:12:51.402398+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "6d0064b899e1",
       "title": "XIAOMI Redmi Watch 6 NFC Zilvergrijs",
       "price": 92.11,
@@ -7802,6 +8561,21 @@
         }
       ],
       "approved_at": "30-11-2026 12:39",
+      "auto_approved": true
+    },
+    {
+      "id": "7afc3f7fe61a",
+      "title": "Apple Magic Mouse (2024)",
+      "price": 59.0,
+      "original_price": 87.31,
+      "discount_percent": 32,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-magic-mouse-2024-r-22558",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2136384_0313d060-6358-4188-b07c-202478f7b2bd.jpg?v=1795786392",
+      "found_at": "2026-12-02T11:30:29.154584+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -8085,6 +8859,21 @@
       "auto_approved": true
     },
     {
+      "id": "98999bd20ce3",
+      "title": "DeLonghi Nespresso CITIZ EN167.B",
+      "price": 98.0,
+      "original_price": 138.16,
+      "discount_percent": 29,
+      "category": "huishouden",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/delonghi-nespresso-citiz-en167-b-r-22577",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2135214_870f19a4-c68c-425d-934b-a205fc5e4cfc.jpg?v=1795786430",
+      "found_at": "2026-12-02T11:30:31.659090+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "ecbb32fe1696",
       "title": "ASUS TUF Gaming A16 FA608UMI-TU205 Gaming-laptop, 40,6 cm (16 inch), WUXGA 144 Hz, AMD Ryzen 7 260, 16 GB RAM, 512 GB SSD, RTX 5060 8 GB, zonder besturingssysteem, grijs jager",
       "price": 1151.46,
@@ -8100,6 +8889,90 @@
       "auto_approved": true
     },
     {
+      "id": "ecd98c40a231",
+      "title": "Asus ZenScreen MB17AHG",
+      "price": 304.0,
+      "original_price": 391.0,
+      "discount_percent": 22,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/asus-zenscreen-mb17ahg-r-22463",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1995275.jpg?v=1795429448",
+      "found_at": "2026-12-02T11:30:31.656741+00:00",
+      "price_history": [
+        {
+          "price": 323.0,
+          "original_price": 368.0,
+          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
+        },
+        {
+          "price": 310.0,
+          "original_price": 382.42,
+          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
+        },
+        {
+          "price": 309.0,
+          "original_price": 381.2,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 310.0,
+          "original_price": 386.09,
+          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
+        },
+        {
+          "price": 296.0,
+          "original_price": 385.15,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 303.0,
+          "original_price": 388.45,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 304.0,
+          "original_price": 391.0,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "73d356aa8506",
+      "title": "XIAOMI REDMI PAD 2 WIFI (11'' - 4/128GB) GREY",
+      "price": 144.93,
+      "original_price": 197.49,
+      "discount_percent": 26,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FBQQXPJZ?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61DIDQuUo9L._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-02T11:03:50.112013+00:00",
+      "price_history": [
+        {
+          "price": 154.75,
+          "original_price": 159.54,
+          "scraped_at": "2026-03-25T19:00:18.566672+00:00"
+        },
+        {
+          "price": 171.92,
+          "original_price": null,
+          "scraped_at": "2026-11-20T15:00:14.340838+00:00"
+        },
+        {
+          "price": 144.93,
+          "original_price": 197.49,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "524a7e84c254",
       "title": "Xiaomi Poco X7 Pro 5G 12GB/512GB, Black",
       "price": 363.68,
@@ -8112,6 +8985,21 @@
       "image": "https://m.media-amazon.com/images/I/61B3BBltQmL._AC_SY300_SX300_QL70_ML2_.jpg",
       "found_at": "2026-12-01T07:15:46.455790+00:00",
       "approved_at": "01-12-2026 08:53",
+      "auto_approved": true
+    },
+    {
+      "id": "2b6f635ac8c0",
+      "title": "ASUS Vivobook 14 X1404VA-EB1250W Azerty",
+      "price": 504.0,
+      "original_price": 615.0,
+      "discount_percent": 18,
+      "category": "laptops",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/asus-vivobook-14-x1404va-eb1250w-azerty-r-22519",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2234835.jpg?v=1796035747",
+      "found_at": "2026-12-02T11:30:31.656452+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -8157,6 +9045,53 @@
       "auto_approved": true
     },
     {
+      "id": "73a74661eb64",
+      "title": "Bosch Serie 8 In'genius ProSilence BGL8SIL5",
+      "price": 555.0,
+      "original_price": 669.0,
+      "discount_percent": 17,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/bosch-serie-8-ingenius-prosilence-bgl8sil5-r-22481",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1391587_e5541150-ac61-4a1a-907d-b40b466b34ba.jpg?v=1795786331",
+      "found_at": "2026-12-02T11:30:31.657940+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "8b5b626054ec",
+      "title": "Apple Watch Series 11 46mm Grijs Sportband S/M",
+      "price": 339.0,
+      "original_price": 428.32,
+      "discount_percent": 20,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-series-11-46mm-grijs-sportband-s-m-r-22412",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2213436_c6f337ee-7778-4058-aa77-4047fe190007.jpg?v=1795511288",
+      "found_at": "2026-12-02T11:30:31.655432+00:00",
+      "price_history": [
+        {
+          "price": 351.0,
+          "original_price": 399.0,
+          "scraped_at": "2026-11-24T15:00:19.842626+00:00"
+        },
+        {
+          "price": 343.0,
+          "original_price": 420.66,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 339.0,
+          "original_price": 428.32,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "c5e539f78a0f",
       "title": "Dell Pro E2425HM - LED-Monitor - 61 cm (24\") (23.8\" sichtbar)",
       "price": 63.98,
@@ -8199,6 +9134,103 @@
       "auto_approved": true
     },
     {
+      "id": "32afaf6c62e4",
+      "title": "Apple AirPods 4 Active Noise Cancellation",
+      "price": 135.0,
+      "original_price": 182.32,
+      "discount_percent": 25,
+      "category": "audio",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-airpods-4-active-noise-cancellation-r-22490",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2092552_90e9905d-12a2-4b6f-9d45-b67732853a79.jpg?v=1796035707",
+      "found_at": "2026-12-02T11:30:29.152986+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "e91d74587b4d",
+      "title": "Garmin vívoactive 6 GPS - 42mm - Amazon Exclusive Smartwatch",
+      "price": 192.68,
+      "original_price": 250.88,
+      "discount_percent": 23,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FQ5TMTTF?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71mRAAy-kyL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-02T11:20:28.162208+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "8a2b37a01d8a",
+      "title": "Apple Watch Series 11 46mm Grijs Sportband M/L",
+      "price": 351.0,
+      "original_price": 435.68,
+      "discount_percent": 19,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-series-11-46mm-grijs-sportband-m-l-r-21909",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2213438_87ccc1a3-56b4-468a-b7be-0283d921042d.jpg?v=1793958954",
+      "found_at": "2026-12-02T11:30:31.655294+00:00",
+      "price_history": [
+        {
+          "price": 368.0,
+          "original_price": 428.74,
+          "scraped_at": "2026-11-12T11:00:18.867039+00:00"
+        },
+        {
+          "price": 363.0,
+          "original_price": 438.23,
+          "scraped_at": "2026-11-13T07:00:25.683994+00:00"
+        },
+        {
+          "price": 342.0,
+          "original_price": 428.26,
+          "scraped_at": "2026-11-14T11:00:18.126086+00:00"
+        },
+        {
+          "price": 330.0,
+          "original_price": 424.83,
+          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
+        },
+        {
+          "price": 342.0,
+          "original_price": 424.83,
+          "scraped_at": "2026-11-18T19:00:18.636868+00:00"
+        },
+        {
+          "price": 330.0,
+          "original_price": 424.53,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 351.0,
+          "original_price": 435.68,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "9d309f86ba86",
+      "title": "Cricut Maker 5 Essential-bundel",
+      "price": 395.0,
+      "original_price": 486.89,
+      "discount_percent": 18,
+      "category": "elektronica",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/cricut-maker-5-essential-bundel-r-22453",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/761328395.jpg?v=1795786313",
+      "found_at": "2026-12-02T11:30:31.658749+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
       "id": "6511d72a5a28",
       "title": "ASUS VA27AQSE Professionele monitor, 68,6 cm (27 inch), IPS, QHD, 99% sRGB, frameloos, HDMI, DisplayPort, VGA, 1 ms, stereo-luidsprekers, verminderd blauw licht, flikkervrij, ergonomisch ontwerp",
       "price": 110.58,
@@ -8211,6 +9243,36 @@
       "image": "https://m.media-amazon.com/images/I/81P2S6AUzXL._AC_SY300_SX300_QL70_ML2_.jpg",
       "found_at": "2026-11-30T07:23:33.241897+00:00",
       "approved_at": "30-11-2026 08:33",
+      "auto_approved": true
+    },
+    {
+      "id": "7f1262077cf6",
+      "title": "Apple iPhone 16 Pro 256GB Desert Titanium",
+      "price": 799.0,
+      "original_price": 927.13,
+      "discount_percent": 13,
+      "category": "smartphones",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-iphone-16-pro-256gb-desert-titanium-r-22623",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2092479_686155ea-9480-465e-be71-d2cb20669f26.jpg?v=1795786511",
+      "found_at": "2026-12-02T11:30:29.153911+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "f2db57e08fdd",
+      "title": "Apple AirPods 4 Active Noise Cancellation",
+      "price": 139.0,
+      "original_price": 183.97,
+      "discount_percent": 24,
+      "category": "audio",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-airpods-4-active-noise-cancellation-r-22491",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2092552_634c4a8a-a124-4b6f-a32d-dc214ae47be4.jpg?v=1796035707",
+      "found_at": "2026-12-02T11:30:29.153052+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -8238,6 +9300,93 @@
         }
       ],
       "approved_at": "01-12-2026 08:53",
+      "auto_approved": true
+    },
+    {
+      "id": "1d6949ecf6eb",
+      "title": "Apple Magic Keyboard iPad Air 13 QWERTY Zwart",
+      "price": 282.0,
+      "original_price": 354.47,
+      "discount_percent": 20,
+      "category": "tablets",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-magic-keyboard-ipad-air-13-qwerty-zwart-r-22697",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2231190.jpg?v=1796035839",
+      "found_at": "2026-12-02T11:30:29.154441+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "1844b0a29b96",
+      "title": "Apple Watch Ultra 3 5G 49mm Zwart Trail Band M/L",
+      "price": 673.0,
+      "original_price": 788.56,
+      "discount_percent": 14,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-ultra-3-5g-49mm-zwart-trail-band-m-l-r-22414",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2213195_371e4c22-5c98-4a33-a243-64571ef4677a.jpg?v=1795511294",
+      "found_at": "2026-12-02T11:30:31.655868+00:00",
+      "price_history": [
+        {
+          "price": 615.0,
+          "original_price": 699.0,
+          "scraped_at": "2026-11-24T15:00:19.842626+00:00"
+        },
+        {
+          "price": 704.0,
+          "original_price": 803.74,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 712.0,
+          "original_price": 801.84,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 697.0,
+          "original_price": 790.31,
+          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
+        },
+        {
+          "price": 673.0,
+          "original_price": 788.56,
+          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
+        }
+      ],
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "483041e8fe66",
+      "title": "Apple Watch Ultra 3 5G 49mm Zwart Ocean Band",
+      "price": 677.0,
+      "original_price": 791.88,
+      "discount_percent": 14,
+      "category": "wearables",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/apple-watch-ultra-3-5g-49mm-zwart-ocean-band-r-22494",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2213203_00c027cb-35ca-4ab2-91e7-cbd27542dc37.jpg?v=1796035719",
+      "found_at": "2026-12-02T11:30:31.655751+00:00",
+      "approved_at": "02-12-2026 12:35",
+      "auto_approved": true
+    },
+    {
+      "id": "6719bd44eb2f",
+      "title": "DeLonghi INISSIA EN80.B",
+      "price": 64.0,
+      "original_price": 87.55,
+      "discount_percent": 26,
+      "category": "huishouden",
+      "source": "Stekkerstore",
+      "condition": "Outlet",
+      "url": "https://stekkerstore.com/products/delonghi-inissia-en80-b-r-22505",
+      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2135323_f0d678a0-8a48-4e12-8598-6763122fa4eb.jpg?v=1796035735",
+      "found_at": "2026-12-02T11:30:31.659011+00:00",
+      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -8319,1246 +9468,6 @@
         }
       ],
       "approved_at": "29-11-2026 16:39",
-      "auto_approved": true
-    },
-    {
-      "id": "8446b5ff5d3d",
-      "title": "Apple Watch SE 3 GPS, Smartwatch van Middernacht aluminium",
-      "price": 180.11,
-      "original_price": 229.0,
-      "discount_percent": 21,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HJBHHPFX?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61zqkFiwDCL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "found_at": "2026-11-29T07:11:13.193609+00:00",
-      "approved_at": "29-11-2026 08:25",
-      "auto_approved": true
-    },
-    {
-      "id": "e227bfc0bacd",
-      "title": "Kerbl IPCam 2.0 HD internetcamera/camera (12V, 10W, IP65) 10810",
-      "price": 110.25,
-      "original_price": 143.2,
-      "discount_percent": 23,
-      "category": "camera",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B01BBK3572?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61uDzb2ErZL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-29T07:16:21.644396+00:00",
-      "approved_at": "29-11-2026 08:25",
-      "auto_approved": true
-    },
-    {
-      "id": "1946562deb90",
-      "title": "MSI MAG 272F X24 Gaming Monitor 27 inch FHD - Rapid IPS-paneel 1920 x 1080, 240 Hz/0,5 ms, HDR Ready, Eye Care, AI Vision HDMI 2.0b, P 1.2a, randloos design, VESA, zwart",
-      "price": 106.33,
-      "original_price": 139.0,
-      "discount_percent": 23,
-      "category": "gaming",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FLF6D1WL?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/81NZetuqkpL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T07:26:31.137797+00:00",
-      "approved_at": "30-11-2026 08:33",
-      "auto_approved": true
-    },
-    {
-      "id": "a07acb0f76eb",
-      "title": "SUUNTO Run 2 GPS hardloophorloge met licht 1,32 inch AMOLED-scherm.",
-      "price": 241.81,
-      "original_price": 299.0,
-      "discount_percent": 19,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HC7324SM?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61NKxG44QPL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T07:14:18.999511+00:00",
-      "approved_at": "30-11-2026 08:33",
-      "auto_approved": true
-    },
-    {
-      "id": "5204d5707407",
-      "title": "emporia SMART.7lite, Senioren-Smartphone (E7LT.v1.bk.01.26)",
-      "price": 220.0,
-      "original_price": 273.49,
-      "discount_percent": 19,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0H5KNNSQM?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/41sXCriTnRL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T07:13:41.730672+00:00",
-      "price_history": [
-        {
-          "price": 217.96,
-          "original_price": 262.93,
-          "scraped_at": "2026-10-15T10:00:51.402552+00:00"
-        },
-        {
-          "price": 228.08,
-          "original_price": 265.22,
-          "scraped_at": "2026-10-23T06:00:22.597522+00:00"
-        },
-        {
-          "price": 223.83,
-          "original_price": 251.77,
-          "scraped_at": "2026-10-28T07:00:42.729088+00:00"
-        },
-        {
-          "price": 225.83,
-          "original_price": 271.94,
-          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
-        },
-        {
-          "price": 225.59,
-          "original_price": 288.44,
-          "scraped_at": "2026-11-25T19:00:29.147866+00:00"
-        },
-        {
-          "price": 220.0,
-          "original_price": 273.49,
-          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 08:53",
-      "auto_approved": true
-    },
-    {
-      "id": "fb4c73d24add",
-      "title": "ZTE V80 Pro Smartphone 4G RAM 20 GB (8 + 12), geheugen 256 GB, display 6,75",
-      "price": 179.22,
-      "original_price": 223.77,
-      "discount_percent": 19,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0GWQRPC5C?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71FsNhZfzzL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T07:12:31.558029+00:00",
-      "price_history": [
-        {
-          "price": 229.58,
-          "original_price": 255.15,
-          "scraped_at": "2026-09-05T10:01:20.483257+00:00"
-        },
-        {
-          "price": 226.94,
-          "original_price": 255.15,
-          "scraped_at": "2026-09-10T14:00:49.275507+00:00"
-        },
-        {
-          "price": 221.65,
-          "original_price": 255.8,
-          "scraped_at": "2026-09-24T14:00:54.619492+00:00"
-        },
-        {
-          "price": 216.35,
-          "original_price": 258.54,
-          "scraped_at": "2026-09-29T18:00:53.483688+00:00"
-        },
-        {
-          "price": 211.06,
-          "original_price": 246.04,
-          "scraped_at": "2026-10-04T18:00:55.208513+00:00"
-        },
-        {
-          "price": 217.68,
-          "original_price": 246.04,
-          "scraped_at": "2026-10-10T06:01:04.522427+00:00"
-        },
-        {
-          "price": 212.39,
-          "original_price": 224.89,
-          "scraped_at": "2026-10-15T10:00:51.402552+00:00"
-        },
-        {
-          "price": 207.11,
-          "original_price": 224.89,
-          "scraped_at": "2026-10-25T15:02:10.681597+00:00"
-        },
-        {
-          "price": 199.76,
-          "original_price": 223.79,
-          "scraped_at": "2026-10-30T19:00:35.151193+00:00"
-        },
-        {
-          "price": 194.52,
-          "original_price": 223.79,
-          "scraped_at": "2026-11-05T07:00:27.989476+00:00"
-        },
-        {
-          "price": 189.29,
-          "original_price": 223.79,
-          "scraped_at": "2026-11-15T15:00:22.443618+00:00"
-        },
-        {
-          "price": 186.67,
-          "original_price": 223.79,
-          "scraped_at": "2026-11-20T15:00:14.340838+00:00"
-        },
-        {
-          "price": 175.2,
-          "original_price": 223.78,
-          "scraped_at": "2026-11-25T19:00:29.147866+00:00"
-        },
-        {
-          "price": 179.22,
-          "original_price": 223.77,
-          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 08:53",
-      "auto_approved": true
-    },
-    {
-      "id": "fb5c2936507a",
-      "title": "Apple Watch SE 3 GPS, Smartwatch van Middernacht aluminium",
-      "price": 184.5,
-      "original_price": 229.0,
-      "discount_percent": 19,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FQG92WYD?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61zqkFiwDCL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "found_at": "2026-11-29T15:26:28.214186+00:00",
-      "price_history": [
-        {
-          "price": 169.85,
-          "original_price": 239.0,
-          "scraped_at": "2026-09-07T06:01:07.732739+00:00"
-        },
-        {
-          "price": 184.5,
-          "original_price": 229.0,
-          "scraped_at": "2026-11-29T15:00:28.281683+00:00"
-        }
-      ],
-      "approved_at": "29-11-2026 16:39",
-      "auto_approved": true
-    },
-    {
-      "id": "1bee9d4b5157",
-      "title": "BenQ GW2491PE 23,8 inch 1080p FHD 120Hz IPS Eye-Care Home Office Monitor",
-      "price": 67.39,
-      "original_price": 86.95,
-      "discount_percent": 22,
-      "category": "tv",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HGKKHRZC?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71gN3HisEcL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T15:33:40.718171+00:00",
-      "price_history": [
-        {
-          "price": 76.81,
-          "original_price": 79.99,
-          "scraped_at": "2026-10-29T07:01:04.315793+00:00"
-        },
-        {
-          "price": 75.11,
-          "original_price": 88.54,
-          "scraped_at": "2026-11-04T11:00:25.136494+00:00"
-        },
-        {
-          "price": 74.48,
-          "original_price": 90.0,
-          "scraped_at": "2026-11-09T15:00:30.815239+00:00"
-        },
-        {
-          "price": 62.9,
-          "original_price": 90.0,
-          "scraped_at": "2026-11-14T19:00:39.339698+00:00"
-        },
-        {
-          "price": 68.99,
-          "original_price": 74.99,
-          "scraped_at": "2026-11-20T07:00:36.808407+00:00"
-        },
-        {
-          "price": 68.24,
-          "original_price": 74.99,
-          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
-        },
-        {
-          "price": 67.39,
-          "original_price": 86.95,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        }
-      ],
-      "approved_at": "30-11-2026 16:50",
-      "auto_approved": true
-    },
-    {
-      "id": "e0042b37a9f1",
-      "title": "ASUS VP229HF Eye Care Gaming Monitor, 56 cm (22 inch), IPS, Full HD, 99% sRGB, frameloos, 100 Hz, adaptieve synchronisatie, MPRT 1ms, HDMI, laag blauw licht, flikkerbescherming, wandmontage",
-      "price": 66.34,
-      "original_price": 85.84,
-      "discount_percent": 22,
-      "category": "gaming",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0DN6Q6LPV?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71oIMKvoipL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T07:41:40.417341+00:00",
-      "price_history": [
-        {
-          "price": 79.44,
-          "original_price": 85.99,
-          "scraped_at": "2026-04-11T10:00:28.360823+00:00"
-        },
-        {
-          "price": 76.23,
-          "original_price": 85.99,
-          "scraped_at": "2026-04-16T10:00:23.646435+00:00"
-        },
-        {
-          "price": 73.39,
-          "original_price": 129.99,
-          "scraped_at": "2026-04-21T10:00:27.461424+00:00"
-        },
-        {
-          "price": 75.25,
-          "original_price": 129.99,
-          "scraped_at": "2026-04-29T14:00:41.882285+00:00"
-        },
-        {
-          "price": 72.35,
-          "original_price": 91.99,
-          "scraped_at": "2026-05-04T14:00:44.969362+00:00"
-        },
-        {
-          "price": 72.6,
-          "original_price": 91.99,
-          "scraped_at": "2026-05-09T14:00:34.823012+00:00"
-        },
-        {
-          "price": 71.34,
-          "original_price": 91.99,
-          "scraped_at": "2026-05-14T18:01:24.439559+00:00"
-        },
-        {
-          "price": 72.99,
-          "original_price": 92.87,
-          "scraped_at": "2026-08-26T06:00:28.732220+00:00"
-        },
-        {
-          "price": 74.03,
-          "original_price": 95.91,
-          "scraped_at": "2026-09-08T06:01:03.837256+00:00"
-        },
-        {
-          "price": 76.13,
-          "original_price": 90.95,
-          "scraped_at": "2026-09-15T10:00:53.032012+00:00"
-        },
-        {
-          "price": 76.56,
-          "original_price": 90.96,
-          "scraped_at": "2026-09-30T06:00:55.393285+00:00"
-        },
-        {
-          "price": 77.0,
-          "original_price": 90.95,
-          "scraped_at": "2026-10-12T18:00:24.994214+00:00"
-        },
-        {
-          "price": 78.32,
-          "original_price": 90.95,
-          "scraped_at": "2026-10-28T11:00:17.715325+00:00"
-        },
-        {
-          "price": 66.34,
-          "original_price": 85.84,
-          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 08:53",
-      "auto_approved": true
-    },
-    {
-      "id": "cf618450e52f",
-      "title": "Sony WF-1000XM5 draadloze hoofdtelefoon met ruisonderdrukking, Bluetooth, in-ear hoofdtelefoon, microfoon, batterijduur tot 24 uur, snellaadfunctie, IPX4, iOS- en Android-compatibel - zwart, klein",
-      "price": 134.55,
-      "original_price": 168.9,
-      "discount_percent": 20,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0C4TLFZSZ?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71-0oKJ85kL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T11:18:21.073619+00:00",
-      "price_history": [
-        {
-          "price": 116.14,
-          "original_price": 169.0,
-          "scraped_at": "2026-11-25T07:00:20.591136+00:00"
-        },
-        {
-          "price": 134.55,
-          "original_price": 168.9,
-          "scraped_at": "2026-11-30T11:00:11.510873+00:00"
-        }
-      ],
-      "approved_at": "30-11-2026 12:39",
-      "auto_approved": true
-    },
-    {
-      "id": "3bbcd52a4248",
-      "title": "SteelSeries Arctis Nova 3P Wireless multiplatform gamingheadset - Mobile App Control - 40uur accuduur - Neodymiummagneetdrivers - 2,4-GHz/Bluetooth - Afneembare microfoon - PS5, PS4, PC, Switch -Zwart",
-      "price": 64.86,
-      "original_price": 84.0,
-      "discount_percent": 22,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0F5GRCTLT?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71kwgiNe1CL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T07:18:28.623934+00:00",
-      "price_history": [
-        {
-          "price": 89.3,
-          "original_price": 89.99,
-          "scraped_at": "2026-05-05T18:01:04.212528+00:00"
-        },
-        {
-          "price": 75.93,
-          "original_price": 89.0,
-          "scraped_at": "2026-10-31T07:01:36.980537+00:00"
-        },
-        {
-          "price": 66.49,
-          "original_price": 89.0,
-          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
-        },
-        {
-          "price": 66.82,
-          "original_price": 89.0,
-          "scraped_at": "2026-11-11T07:00:30.969892+00:00"
-        },
-        {
-          "price": 64.17,
-          "original_price": 69.99,
-          "scraped_at": "2026-11-21T07:00:27.766321+00:00"
-        },
-        {
-          "price": 64.86,
-          "original_price": 84.0,
-          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 08:53",
-      "auto_approved": true
-    },
-    {
-      "id": "9aece7d551ce",
-      "title": "Turtle Beach Stealth 500 draadloze multiplatform-gamingheadset, PS5 en PC",
-      "price": 59.01,
-      "original_price": 76.19,
-      "discount_percent": 22,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0CYWJJLBY?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71iRu-rLIHL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T07:18:03.665564+00:00",
-      "price_history": [
-        {
-          "price": 58.82,
-          "original_price": 76.19,
-          "scraped_at": "2026-11-26T07:00:24.528669+00:00"
-        },
-        {
-          "price": 59.01,
-          "original_price": 76.19,
-          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 08:53",
-      "auto_approved": true
-    },
-    {
-      "id": "767232dd19a6",
-      "title": "Samsung Galaxy Watch8 - 44 mm - silber - intelligente Uhr mit Sportband - Gummi - wei? - Bandgr??e: M/L - Anzeige 3.7 cm (1.47\")",
-      "price": 195.15,
-      "original_price": 238.89,
-      "discount_percent": 18,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FLWB91R8?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51xUgwzsouL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T11:23:08.642389+00:00",
-      "price_history": [
-        {
-          "price": 197.2,
-          "original_price": 238.89,
-          "scraped_at": "2026-11-25T07:00:20.591136+00:00"
-        },
-        {
-          "price": 195.15,
-          "original_price": 238.89,
-          "scraped_at": "2026-11-30T11:00:11.510873+00:00"
-        }
-      ],
-      "approved_at": "30-11-2026 12:39",
-      "auto_approved": true
-    },
-    {
-      "id": "3e7da613e335",
-      "title": "MSI Pro MP223 Monitor 22,3 inch Full HD (1920 x 1080), 100Hz, VA, 4ms, FreeSync, HDMI, VGA, anti-reflectie, anti-flikkering, minder blauw licht, TÜV, VESA, Kensington, zwart",
-      "price": 105.41,
-      "original_price": 133.1,
-      "discount_percent": 20,
-      "category": "tv",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0C3MQYTFC?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71UNKNYRWSL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:22:58.493594+00:00",
-      "price_history": [
-        {
-          "price": 106.69,
-          "original_price": 133.75,
-          "scraped_at": "2026-11-21T15:00:14.557248+00:00"
-        },
-        {
-          "price": 105.41,
-          "original_price": 133.1,
-          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "a8747732b3fe",
-      "title": "Emporia SIMPLICITYglam.4G mobiele telefoon voor senioren zonder abonnement, klaptelefoon met grote toetsen, noodoproepknop, 2,8 inch kleurendisplay, hoog volume, volte, 3 snelkeuzetoetsen, incl.",
-      "price": 68.59,
-      "original_price": 87.84,
-      "discount_percent": 21,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0DX26N66T?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71cIVMAorPL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T11:08:14.142144+00:00",
-      "price_history": [
-        {
-          "price": 69.59,
-          "original_price": 87.84,
-          "scraped_at": "2026-11-25T07:00:20.591136+00:00"
-        },
-        {
-          "price": 68.59,
-          "original_price": 87.84,
-          "scraped_at": "2026-11-30T11:00:11.510873+00:00"
-        }
-      ],
-      "approved_at": "30-11-2026 12:39",
-      "auto_approved": true
-    },
-    {
-      "id": "1e5e82415a91",
-      "title": "Sony INZONE E9 bedrade in-ear gaminghoofdtelefoon",
-      "price": 94.71,
-      "original_price": 119.0,
-      "discount_percent": 20,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HK1BV1SF?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61qQHWFhrcL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-11-30T11:17:30.358496+00:00",
-      "price_history": [
-        {
-          "price": 97.02,
-          "original_price": 119.0,
-          "scraped_at": "2026-11-25T07:00:20.591136+00:00"
-        },
-        {
-          "price": 94.71,
-          "original_price": 119.0,
-          "scraped_at": "2026-11-30T11:00:11.510873+00:00"
-        }
-      ],
-      "approved_at": "30-11-2026 12:39",
-      "auto_approved": true
-    },
-    {
-      "id": "4e57c16a8976",
-      "title": "KOORUI 27\" Curved Computer Monitor - Full HD 1080P Gaming 144Hz 1500R HDMI VGA, Eye Care",
-      "price": 89.09,
-      "original_price": 109.99,
-      "discount_percent": 19,
-      "category": "gaming",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0C4TMX63V?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71Z4jbUe1gL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:21:52.682947+00:00",
-      "price_history": [
-        {
-          "price": 111.45,
-          "original_price": 149.99,
-          "scraped_at": "2026-10-07T10:00:56.628747+00:00"
-        },
-        {
-          "price": 106.69,
-          "original_price": 109.99,
-          "scraped_at": "2026-10-12T10:00:20.170459+00:00"
-        },
-        {
-          "price": 105.96,
-          "original_price": null,
-          "scraped_at": "2026-10-23T06:00:22.597522+00:00"
-        },
-        {
-          "price": 89.09,
-          "original_price": 109.99,
-          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "edc17e08a90d",
-      "title": "instax Fujifilm mini 12 instant mini camera, Pastel Blauw",
-      "price": 65.79,
-      "original_price": 81.95,
-      "discount_percent": 19,
-      "category": "camera",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0BV37WZJL?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51NfShWOj-L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:17:39.411348+00:00",
-      "price_history": [
-        {
-          "price": 69.01,
-          "original_price": 71.89,
-          "scraped_at": "2026-03-08T15:00:19.508119+00:00"
-        },
-        {
-          "price": 69.73,
-          "original_price": 71.89,
-          "scraped_at": "2026-03-16T11:00:25.232648+00:00"
-        },
-        {
-          "price": 68.62,
-          "original_price": 73.0,
-          "scraped_at": "2026-03-24T07:00:15.823321+00:00"
-        },
-        {
-          "price": 69.11,
-          "original_price": 71.99,
-          "scraped_at": "2026-04-04T10:00:23.657277+00:00"
-        },
-        {
-          "price": 70.81,
-          "original_price": 73.0,
-          "scraped_at": "2026-04-14T10:00:16.849075+00:00"
-        },
-        {
-          "price": 70.08,
-          "original_price": 73.0,
-          "scraped_at": "2026-04-27T10:00:27.153720+00:00"
-        },
-        {
-          "price": 61.42,
-          "original_price": 74.0,
-          "scraped_at": "2026-06-06T06:00:41.924055+00:00"
-        },
-        {
-          "price": 60.71,
-          "original_price": 74.95,
-          "scraped_at": "2026-06-11T06:00:26.597327+00:00"
-        },
-        {
-          "price": 70.93,
-          "original_price": 73.89,
-          "scraped_at": "2026-10-02T06:00:51.199315+00:00"
-        },
-        {
-          "price": 64.39,
-          "original_price": 69.99,
-          "scraped_at": "2026-10-15T06:00:27.396754+00:00"
-        },
-        {
-          "price": 59.22,
-          "original_price": 73.52,
-          "scraped_at": "2026-11-13T19:00:18.474439+00:00"
-        },
-        {
-          "price": 65.79,
-          "original_price": 81.95,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "83a173352de0",
-      "title": "JBL Live Beam 4, Draadloze Oordopjes met Bluetooth, Champagne",
-      "price": 103.32,
-      "original_price": 126.0,
-      "discount_percent": 18,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0GSCTVSQJ?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61SZlRVuhwL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T15:04:41.528155+00:00",
-      "price_history": [
-        {
-          "price": 113.16,
-          "original_price": 138.0,
-          "scraped_at": "2026-11-06T07:00:23.469031+00:00"
-        },
-        {
-          "price": 109.06,
-          "original_price": 133.0,
-          "scraped_at": "2026-11-21T07:00:27.766321+00:00"
-        },
-        {
-          "price": 103.32,
-          "original_price": 126.0,
-          "scraped_at": "2026-12-01T15:00:10.630444+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 16:17",
-      "auto_approved": true
-    },
-    {
-      "id": "0230e02998fb",
-      "title": "Garmin vívoactive 6 GPS - 42mm - Amazon Exclusive Smartwatch",
-      "price": 218.41,
-      "original_price": 259.12,
-      "discount_percent": 15,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FQ5XDGZ8?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71PfZr6npOL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T15:07:31.542518+00:00",
-      "approved_at": "01-12-2026 16:17",
-      "auto_approved": true
-    },
-    {
-      "id": "64fad9a885bd",
-      "title": "ctronics 5X Optische Zoom Bewakingscamera Outdoor met 20 m Kleur Nachtzicht, 1080 P PTZ CCTV Camera Outdoor Bewakingscamera 355 ° Pan 90 ° Tilt Auto Tracking Menselijke Detectie Twee-weg Audio",
-      "price": 65.09,
-      "original_price": 79.99,
-      "discount_percent": 18,
-      "category": "camera",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B08MC1VXC6?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61RZs1RDApL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:16:53.347228+00:00",
-      "price_history": [
-        {
-          "price": 63.36,
-          "original_price": 79.99,
-          "scraped_at": "2026-04-01T18:00:20.828719+00:00"
-        },
-        {
-          "price": 66.11,
-          "original_price": 75.5,
-          "scraped_at": "2026-04-17T10:00:23.919997+00:00"
-        },
-        {
-          "price": 65.14,
-          "original_price": 75.5,
-          "scraped_at": "2026-04-22T14:00:31.231632+00:00"
-        },
-        {
-          "price": 64.17,
-          "original_price": 79.99,
-          "scraped_at": "2026-04-27T18:00:48.043521+00:00"
-        },
-        {
-          "price": 63.2,
-          "original_price": 79.99,
-          "scraped_at": "2026-05-03T06:00:30.790666+00:00"
-        },
-        {
-          "price": 66.0,
-          "original_price": 79.99,
-          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
-        },
-        {
-          "price": 65.09,
-          "original_price": 79.99,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "985e232d24ce",
-      "title": "Jabra Evolve3 75 On-Ear Draadloze Headset met Microfoon voor Werk, Zwart",
-      "price": 213.36,
-      "original_price": 249.63,
-      "discount_percent": 14,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FS4FGWD4?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61B4rd9qCOL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:12:48.798995+00:00",
-      "price_history": [
-        {
-          "price": 238.99,
-          "original_price": 248.95,
-          "scraped_at": "2026-09-28T10:00:30.207143+00:00"
-        },
-        {
-          "price": 233.3,
-          "original_price": 243.02,
-          "scraped_at": "2026-10-04T06:00:40.210764+00:00"
-        },
-        {
-          "price": 219.84,
-          "original_price": 229.0,
-          "scraped_at": "2026-10-11T06:00:51.207584+00:00"
-        },
-        {
-          "price": 223.4,
-          "original_price": 249.63,
-          "scraped_at": "2026-11-21T19:00:16.576160+00:00"
-        },
-        {
-          "price": 218.38,
-          "original_price": 249.63,
-          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
-        },
-        {
-          "price": 213.36,
-          "original_price": 249.63,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "37149589b38e",
-      "title": "JBL Live 680NC, Draadloze On-Ear Koptelefoon, Wit",
-      "price": 84.88,
-      "original_price": 99.99,
-      "discount_percent": 15,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0GLPSVQJR?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51yc5lI0ACL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:11:09.072893+00:00",
-      "price_history": [
-        {
-          "price": 100.84,
-          "original_price": null,
-          "scraped_at": "2026-09-16T06:00:24.429739+00:00"
-        },
-        {
-          "price": 96.99,
-          "original_price": 112.0,
-          "scraped_at": "2026-09-26T18:00:26.737999+00:00"
-        },
-        {
-          "price": 95.85,
-          "original_price": 112.0,
-          "scraped_at": "2026-10-02T10:00:37.377925+00:00"
-        },
-        {
-          "price": 94.69,
-          "original_price": 112.0,
-          "scraped_at": "2026-10-07T10:00:56.628747+00:00"
-        },
-        {
-          "price": 92.63,
-          "original_price": 112.0,
-          "scraped_at": "2026-10-14T06:00:52.150262+00:00"
-        },
-        {
-          "price": 86.62,
-          "original_price": 96.41,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 86.51,
-          "original_price": 98.99,
-          "scraped_at": "2026-11-26T15:00:36.846377+00:00"
-        },
-        {
-          "price": 84.88,
-          "original_price": 99.99,
-          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "e0ccfaef4567",
-      "title": "ANIO 5 (rood) - 1,3 inch touch-kleurendisplay - IP67 waterdicht telefoonhorloge voor kinderen - oproepen, berichten, schoolmodus, SOS-functie, GPS, stappenteller, weer-app, Made in Germany DSGVO conform",
-      "price": 158.99,
-      "original_price": 184.72,
-      "discount_percent": 13,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B08MF9NC7X?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/81Tf2b+zobS._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:14:43.777865+00:00",
-      "price_history": [
-        {
-          "price": 166.29,
-          "original_price": null,
-          "scraped_at": "2026-11-05T15:00:17.269686+00:00"
-        },
-        {
-          "price": 158.99,
-          "original_price": null,
-          "scraped_at": "2026-11-10T19:00:17.592626+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "e6a725df90db",
-      "title": "Sony WH-CH730N draadloze koptelefoon met Noise Cancelling",
-      "price": 89.22,
-      "original_price": 99.99,
-      "discount_percent": 10,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HBRTG3FY?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/617GIk4uvML._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T11:08:42.406122+00:00",
-      "price_history": [
-        {
-          "price": 97.02,
-          "original_price": 119.0,
-          "scraped_at": "2026-10-16T18:00:21.663742+00:00"
-        },
-        {
-          "price": 91.61,
-          "original_price": 119.0,
-          "scraped_at": "2026-10-25T19:01:17.028235+00:00"
-        },
-        {
-          "price": 92.47,
-          "original_price": 119.0,
-          "scraped_at": "2026-10-31T07:01:36.980537+00:00"
-        },
-        {
-          "price": 91.32,
-          "original_price": 119.0,
-          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
-        },
-        {
-          "price": 89.22,
-          "original_price": 99.99,
-          "scraped_at": "2026-11-14T07:00:35.741106+00:00"
-        },
-        {
-          "price": 86.19,
-          "original_price": 99.99,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 89.22,
-          "original_price": 99.99,
-          "scraped_at": "2026-12-01T11:00:12.597121+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 12:21",
-      "auto_approved": true
-    },
-    {
-      "id": "6222696e0ef6",
-      "title": "TECLAST P33 Tablet 10,1 inch Android tablets met 10 accessoires, Gemini AI, 64 GB ROM + 4 TB TF, 5G WiFi, Widevine L1, Octa-Core, 6000 mAh/OTG, tablet met toetsenbord + hoes + pen + muis + 3,5 mm",
-      "price": 134.95,
-      "original_price": 149.1,
-      "discount_percent": 9,
-      "category": "tablets",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B09FL1GGGL?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/81YLq4p-jWL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T11:03:39.927153+00:00",
-      "price_history": [
-        {
-          "price": 130.49,
-          "original_price": 149.1,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 134.95,
-          "original_price": 149.21,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 12:21",
-      "auto_approved": true
-    },
-    {
-      "id": "acc2c3490a5f",
-      "title": "ASUS Vivobook 14 X1407QA-LYO84W - 14 inch - WUXGA 1920x1200 60Hz Laptop (Snapdragon X X1-26-100 tot 2,97GHz, LPDDR5X 16GB, 512GB SSD, Windows 11 Home) - AZERTY toetsenbord - zonder oplader",
-      "price": 761.45,
-      "original_price": 803.06,
-      "discount_percent": 5,
-      "category": "laptops",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0999KGC3M?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61d0yKv3heL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T15:01:42.663892+00:00",
-      "approved_at": "01-12-2026 16:17",
-      "auto_approved": true
-    },
-    {
-      "id": "608810faa873",
-      "title": "Nothing Headphone (1) Draadloze Over-Ear Koptelefoon met ANC, tot 80 uur batterij, Hi-Res, ruimtelijk geluid, waterbestendig – Wit",
-      "price": 160.26,
-      "original_price": 174.0,
-      "discount_percent": 7,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0F66XD5LF?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51lEvBqF31L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:11:59.962803+00:00",
-      "price_history": [
-        {
-          "price": 172.87,
-          "original_price": 205.0,
-          "scraped_at": "2026-10-07T10:00:56.628747+00:00"
-        },
-        {
-          "price": 158.07,
-          "original_price": 199.0,
-          "scraped_at": "2026-10-20T10:00:21.860703+00:00"
-        },
-        {
-          "price": 170.95,
-          "original_price": 199.0,
-          "scraped_at": "2026-10-27T11:00:28.628969+00:00"
-        },
-        {
-          "price": 149.92,
-          "original_price": 199.0,
-          "scraped_at": "2026-11-01T15:00:30.633333+00:00"
-        },
-        {
-          "price": 173.63,
-          "original_price": 199.0,
-          "scraped_at": "2026-11-16T07:00:19.909616+00:00"
-        },
-        {
-          "price": 165.22,
-          "original_price": 173.92,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 156.96,
-          "original_price": 165.22,
-          "scraped_at": "2026-11-26T15:00:36.846377+00:00"
-        },
-        {
-          "price": 160.26,
-          "original_price": 174.0,
-          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
-        }
-      ],
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "bd4e40c66d63",
-      "title": "Beats 360 — over-ear koptelefoon met verwisselbare kussens, zweet- en waterbestendigheid en ruisonderdrukking — zachtblauw met zachtblauwe kussens van hoogwaardig gebreid textiel",
-      "price": 262.21,
-      "original_price": 278.95,
-      "discount_percent": 6,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HBZGQHWF?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71vNK2HtxQL._AC_SX342_SY445_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:12:14.827402+00:00",
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "062e77878857",
-      "title": "ASUS Chromebook Plus CX3402CVA - Laptop 14\" FHD (Intel Core 3, 8GB RAM, 128GB UFS, ChromeOS) Wit, QWERTY + 12 maanden Google AI Pro met Gemini Pro en 5TB Opslag",
-      "price": 355.07,
-      "original_price": 373.76,
-      "discount_percent": 5,
-      "category": "laptops",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0GFF77Y33?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61E5pJpWJ5L._AC_SX300_SY300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:02:39.971471+00:00",
-      "price_history": [
-        {
-          "price": 338.25,
-          "original_price": 373.76,
-          "scraped_at": "2026-11-21T15:00:14.557248+00:00"
-        },
-        {
-          "price": 343.86,
-          "original_price": 373.76,
-          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
-        },
-        {
-          "price": 355.07,
-          "original_price": 373.76,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "6b1adbf0aeab",
-      "title": "Xiaomi 17T Smartphone 12+256GB Zwart 6.59 120Hz Display",
-      "price": 487.42,
-      "original_price": 509.99,
-      "discount_percent": 4,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0GS6C6FP1?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61lcr3WR4RL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-01T19:08:26.929618+00:00",
-      "approved_at": "01-12-2026 20:32",
-      "auto_approved": true
-    },
-    {
-      "id": "b729545dd733",
-      "title": "JBL Quantum 950 Draadloze Bluetooth-gaming-headset, zwart",
-      "price": 245.48,
-      "original_price": 259.0,
-      "discount_percent": 5,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FWD9LJV4?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/6149f8M4uKL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:13:25.433580+00:00",
-      "price_history": [
-        {
-          "price": 238.75,
-          "original_price": 266.0,
-          "scraped_at": "2026-10-19T10:00:26.909287+00:00"
-        },
-        {
-          "price": 238.77,
-          "original_price": 259.0,
-          "scraped_at": "2026-11-20T15:00:14.340838+00:00"
-        },
-        {
-          "price": 245.48,
-          "original_price": 259.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "1d9d74c840fd",
-      "title": "Razer Barracuda V2 Pro - Draadloze gamingheadset met ANC - 2,4 GHz & Bluetooth - 40 mm-drivers - THX Spatial Audio - Veelzijdige microfoon met twee modi - Opvouwbaar",
-      "price": 208.15,
-      "original_price": 219.99,
-      "discount_percent": 5,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HLDN1RMY?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71lUbsEirzL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:12:29.266484+00:00",
-      "price_history": [
-        {
-          "price": 215.59,
-          "original_price": 219.99,
-          "scraped_at": "2026-11-16T15:00:20.496819+00:00"
-        },
-        {
-          "price": 213.11,
-          "original_price": 219.99,
-          "scraped_at": "2026-11-21T19:00:16.576160+00:00"
-        },
-        {
-          "price": 210.63,
-          "original_price": 219.99,
-          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
-        },
-        {
-          "price": 208.15,
-          "original_price": 219.99,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "f0328356ffb8",
-      "title": "JBL Endurance Pace Open-Ear Sport Hoofdtelefoon met Bluetooth, 10 uur batterijduur, lichtgewicht titanium geheugendraad nekband, IP68 waterdicht en stofdicht, JBL OpenSound-technologie, zwart/limoen",
-      "price": 60.89,
-      "original_price": 64.99,
-      "discount_percent": 6,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0G844C23M?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/518oIaiWYKL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:07:55.009036+00:00",
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "cd0fb07a5961",
-      "title": "Sony INZONE H9 II draadloze gamingheadset met noise cancelling - afgestemd door Fnatic, 360 Spatial Sound, AI-ruisonderdrukkende microfoon, 30 uur batterijduur, Bluetooth/LE/2,4 GHz/bedraad, pc- zwart",
-      "price": 160.55,
-      "original_price": 169.0,
-      "discount_percent": 4,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FKN1RM1N?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/41tLQWGi1VL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:10:43.727522+00:00",
-      "approved_at": "02-12-2026 08:32",
-      "auto_approved": true
-    },
-    {
-      "id": "7e93bfebbda7",
-      "title": "Pioneer hdj-x10 zilveren hoofdband hoofdtelefoon – hoofdtelefoon (opliggend, haarband, 5-40.000 Hz, 3500 MW, 106 dB, 32 Ohm)",
-      "price": 256.08,
-      "original_price": 264.0,
-      "discount_percent": 3,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B075BBH9D6?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61zSvt044jL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-02T07:13:43.715797+00:00",
-      "approved_at": "02-12-2026 08:32",
       "auto_approved": true
     }
   ]
