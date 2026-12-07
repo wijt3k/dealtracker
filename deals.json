@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T16:04:15.627601+00:00",
-  "total": 281,
+  "updated_at": "2026-12-07T19:45:52.730987+00:00",
+  "total": 300,
   "deals": [
     {
       "id": "bb2e4cac9c14",
@@ -770,6 +770,21 @@
         }
       ],
       "approved_at": "05-12-2026 20:47",
+      "auto_approved": true
+    },
+    {
+      "id": "7f5f14e6a9c0",
+      "title": "8MP Wi-Fi Outdoor PTZ Dome IP-camera met spots en smart tracking - Foscam SD8P wit",
+      "price": 123.46,
+      "original_price": 202.83,
+      "discount_percent": 39,
+      "category": "camera",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0DH4YZQ67?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/41fEwSkhXML._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:21:01.359118+00:00",
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -1759,6 +1774,68 @@
       "auto_approved": true
     },
     {
+      "id": "117686e69136",
+      "title": "MSI PRO MP273 E14A PC-monitor 27\" FHD, 1920x1080 IPS, 144Hz, 1ms, HDR",
+      "price": 82.39,
+      "original_price": 121.98,
+      "discount_percent": 32,
+      "category": "tv",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GGSWRRZR?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71Lv-JwC5qL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:26:59.827437+00:00",
+      "price_history": [
+        {
+          "price": 102.59,
+          "original_price": 114.62,
+          "scraped_at": "2026-10-20T10:00:21.860703+00:00"
+        },
+        {
+          "price": 104.54,
+          "original_price": 114.62,
+          "scraped_at": "2026-10-25T11:00:51.775646+00:00"
+        },
+        {
+          "price": 108.47,
+          "original_price": 115.56,
+          "scraped_at": "2026-10-30T15:00:41.255003+00:00"
+        },
+        {
+          "price": 106.05,
+          "original_price": 117.48,
+          "scraped_at": "2026-11-04T15:00:13.516487+00:00"
+        },
+        {
+          "price": 105.45,
+          "original_price": 117.48,
+          "scraped_at": "2026-11-10T15:00:14.888515+00:00"
+        },
+        {
+          "price": 107.19,
+          "original_price": null,
+          "scraped_at": "2026-11-15T19:00:40.418283+00:00"
+        },
+        {
+          "price": 94.03,
+          "original_price": 100.97,
+          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
+        },
+        {
+          "price": 119.01,
+          "original_price": null,
+          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
+        },
+        {
+          "price": 82.39,
+          "original_price": 121.98,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "d1b184e059d0",
       "title": "KOORUI Gebogen Monitor - 24 Inch FHD Gebogen Computermonitor, VA Paneel, 100Hz, Kromming 1500R",
       "price": 80.81,
@@ -2591,6 +2668,53 @@
       "auto_approved": true
     },
     {
+      "id": "29effaa35c34",
+      "title": "instax WIDE 400 CAMERA EX D",
+      "price": 106.55,
+      "original_price": 136.0,
+      "discount_percent": 21,
+      "category": "camera",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0D5J4749K?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71pBOAvS5wL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:21:41.878716+00:00",
+      "price_history": [
+        {
+          "price": 121.25,
+          "original_price": null,
+          "scraped_at": "2026-08-10T18:00:30.966504+00:00"
+        },
+        {
+          "price": 107.06,
+          "original_price": null,
+          "scraped_at": "2026-08-16T06:00:30.910873+00:00"
+        },
+        {
+          "price": 108.05,
+          "original_price": 139.0,
+          "scraped_at": "2026-09-07T06:01:07.732739+00:00"
+        },
+        {
+          "price": 108.67,
+          "original_price": null,
+          "scraped_at": "2026-09-14T14:00:23.498650+00:00"
+        },
+        {
+          "price": 105.91,
+          "original_price": null,
+          "scraped_at": "2026-09-20T18:00:59.350653+00:00"
+        },
+        {
+          "price": 106.55,
+          "original_price": 136.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "4032db26e0be",
       "title": "Huawei P30 Pro, Android 9.0 (Pie), Dual Sim, 256 GB, Zwart",
       "price": 230.08,
@@ -2630,6 +2754,38 @@
         }
       ],
       "approved_at": "04-12-2026 20:53",
+      "auto_approved": true
+    },
+    {
+      "id": "3e7da613e335",
+      "title": "MSI Pro MP223 Monitor 22,3 inch Full HD (1920 x 1080), 100Hz, VA, 4ms, FreeSync, HDMI, VGA, anti-reflectie, anti-flikkering, minder blauw licht, TÜV, VESA, Kensington, zwart",
+      "price": 104.13,
+      "original_price": 132.8,
+      "discount_percent": 21,
+      "category": "tv",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0C3MQYTFC?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71UNKNYRWSL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:28:52.779305+00:00",
+      "price_history": [
+        {
+          "price": 106.69,
+          "original_price": 133.75,
+          "scraped_at": "2026-11-21T15:00:14.557248+00:00"
+        },
+        {
+          "price": 105.41,
+          "original_price": 133.1,
+          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
+        },
+        {
+          "price": 104.13,
+          "original_price": 132.8,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -2902,6 +3058,68 @@
       "auto_approved": true
     },
     {
+      "id": "4bd2547e3407",
+      "title": "KOSPET PULSE 2 Robuuste smartwatch, GPS, LED-zaklamp",
+      "price": 60.75,
+      "original_price": 76.99,
+      "discount_percent": 21,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0H6B1HMLS?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71UEe2HMqgL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:16:11.778853+00:00",
+      "price_history": [
+        {
+          "price": 75.45,
+          "original_price": 76.99,
+          "scraped_at": "2026-09-05T10:01:20.483257+00:00"
+        },
+        {
+          "price": 72.43,
+          "original_price": 74.05,
+          "scraped_at": "2026-09-25T14:00:53.253626+00:00"
+        },
+        {
+          "price": 60.71,
+          "original_price": 74.05,
+          "scraped_at": "2026-09-30T14:01:01.133658+00:00"
+        },
+        {
+          "price": 58.66,
+          "original_price": 64.99,
+          "scraped_at": "2026-10-05T14:00:25.734384+00:00"
+        },
+        {
+          "price": 68.21,
+          "original_price": 74.05,
+          "scraped_at": "2026-10-11T18:00:51.982625+00:00"
+        },
+        {
+          "price": 64.36,
+          "original_price": 70.73,
+          "scraped_at": "2026-10-16T18:00:21.663742+00:00"
+        },
+        {
+          "price": 66.46,
+          "original_price": 69.48,
+          "scraped_at": "2026-11-06T11:00:16.459071+00:00"
+        },
+        {
+          "price": 60.32,
+          "original_price": 76.99,
+          "scraped_at": "2026-12-02T19:00:11.921271+00:00"
+        },
+        {
+          "price": 60.75,
+          "original_price": 76.99,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "733e285d3734",
       "title": "Acer Chromebook Spin 314 CP314-2HN-C9H2 AZERTY",
       "price": 338.2,
@@ -2990,6 +3208,38 @@
         }
       ],
       "approved_at": "04-12-2026 08:49",
+      "auto_approved": true
+    },
+    {
+      "id": "434f69fb4cc9",
+      "title": "Google Pixel Watch 4 (41 mm) - Android-smartwatch met koepelvormig display, uitgebreide gezondheids- en fitnesstracking en hulp van Gemini - Matzwarte aluminium behuizing - Obsidian Active band - LTE",
+      "price": 204.18,
+      "original_price": 249.0,
+      "discount_percent": 17,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FJFVDXSG?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/51I+ETF1+fL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:17:49.090094+00:00",
+      "price_history": [
+        {
+          "price": 209.1,
+          "original_price": 255.0,
+          "scraped_at": "2026-11-25T19:00:29.147866+00:00"
+        },
+        {
+          "price": 244.02,
+          "original_price": 249.0,
+          "scraped_at": "2026-12-02T19:00:11.921271+00:00"
+        },
+        {
+          "price": 204.18,
+          "original_price": 249.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -3302,6 +3552,93 @@
       "auto_approved": true
     },
     {
+      "id": "386942fdd395",
+      "title": "instax Fujifilm SQUARE SQ1 Chalk White, instant SQUARE camera",
+      "price": 97.57,
+      "original_price": 119.0,
+      "discount_percent": 18,
+      "category": "camera",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B08H87XDP3?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61YZ7TCpWRL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:19:43.627870+00:00",
+      "price_history": [
+        {
+          "price": 101.3,
+          "original_price": 108.99,
+          "scraped_at": "2026-07-29T18:00:45.374772+00:00"
+        },
+        {
+          "price": 105.72,
+          "original_price": 108.99,
+          "scraped_at": "2026-08-10T18:00:30.966504+00:00"
+        },
+        {
+          "price": 101.85,
+          "original_price": null,
+          "scraped_at": "2026-08-16T06:00:30.910873+00:00"
+        },
+        {
+          "price": 102.82,
+          "original_price": 106.0,
+          "scraped_at": "2026-09-23T06:01:06.979137+00:00"
+        },
+        {
+          "price": 105.72,
+          "original_price": null,
+          "scraped_at": "2026-10-04T18:00:55.208513+00:00"
+        },
+        {
+          "price": 104.63,
+          "original_price": 108.99,
+          "scraped_at": "2026-10-10T06:01:04.522427+00:00"
+        },
+        {
+          "price": 91.99,
+          "original_price": 109.25,
+          "scraped_at": "2026-10-15T10:00:51.402552+00:00"
+        },
+        {
+          "price": 93.06,
+          "original_price": 99.0,
+          "scraped_at": "2026-10-20T14:00:22.521614+00:00"
+        },
+        {
+          "price": 97.68,
+          "original_price": 108.0,
+          "scraped_at": "2026-10-31T11:00:57.443036+00:00"
+        },
+        {
+          "price": 96.64,
+          "original_price": 108.99,
+          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
+        },
+        {
+          "price": 96.65,
+          "original_price": 106.91,
+          "scraped_at": "2026-11-10T11:00:16.307936+00:00"
+        },
+        {
+          "price": 96.67,
+          "original_price": 109.52,
+          "scraped_at": "2026-11-16T19:01:20.417158+00:00"
+        },
+        {
+          "price": 99.64,
+          "original_price": 106.0,
+          "scraped_at": "2026-11-22T11:00:12.649837+00:00"
+        },
+        {
+          "price": 97.57,
+          "original_price": 119.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "43d8baab8e3b",
       "title": "POCO C95 Pro, Smartphone 6+128 GB, Zwart, 7500mAh batterij 45W snelladen",
       "price": 172.13,
@@ -3462,6 +3799,21 @@
         }
       ],
       "approved_at": "04-12-2026 20:53",
+      "auto_approved": true
+    },
+    {
+      "id": "a6038a94018d",
+      "title": "Monitor (LS24HG302EUXEN)",
+      "price": 95.29,
+      "original_price": 115.99,
+      "discount_percent": 17,
+      "category": "tv",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0H3TZ36KH?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/713vK1ERSsL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:26:24.839204+00:00",
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -3931,6 +4283,33 @@
       "auto_approved": true
     },
     {
+      "id": "57e92de67a6e",
+      "title": "Gaming Monitor 27 inch, QHD 1440p Gaming PC Monitors, 200Hz IPS scherm, 1ms, 1200:1, HDR400, 95% DCI-P3, Eye Care Screen, HDMI 2.1 & DP 1.4",
+      "price": 114.0,
+      "original_price": 134.36,
+      "discount_percent": 15,
+      "category": "gaming",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GCD9M3TT?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71l1Pqla0dL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:32:01.002814+00:00",
+      "price_history": [
+        {
+          "price": 115.36,
+          "original_price": 134.36,
+          "scraped_at": "2026-12-01T07:00:18.392516+00:00"
+        },
+        {
+          "price": 114.0,
+          "original_price": 134.36,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "187b0d8758a3",
       "title": "Oppo A60 5G, Dual, 4/128GB, Black Red",
       "price": 158.05,
@@ -4000,6 +4379,43 @@
       "image": "https://m.media-amazon.com/images/I/51fHZgcpctL._AC_SY300_SX300_QL70_ML2_.jpg",
       "found_at": "2026-12-05T11:08:54.309953+00:00",
       "approved_at": "05-12-2026 12:34",
+      "auto_approved": true
+    },
+    {
+      "id": "1fbf3ced0967",
+      "title": "HUAWEI WATCH GT Runner 2 Smartwatch voor mannen, Marathon-modus, Oranje",
+      "price": 199.0,
+      "original_price": 230.0,
+      "discount_percent": 13,
+      "category": "wearables",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GKNKMM7K?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/81UymCDn1hL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:17:20.899056+00:00",
+      "price_history": [
+        {
+          "price": 210.22,
+          "original_price": 230.0,
+          "scraped_at": "2026-11-05T11:00:22.698955+00:00"
+        },
+        {
+          "price": 207.26,
+          "original_price": 222.86,
+          "scraped_at": "2026-11-22T19:00:15.300242+00:00"
+        },
+        {
+          "price": 213.39,
+          "original_price": 229.99,
+          "scraped_at": "2026-12-02T19:00:11.921271+00:00"
+        },
+        {
+          "price": 199.0,
+          "original_price": 230.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -4533,6 +4949,43 @@
       "auto_approved": true
     },
     {
+      "id": "eb9266681179",
+      "title": "Sonos Ace Ultra Noise Cancelling Wireless Koptelefoon (Wit)",
+      "price": 409.17,
+      "original_price": 449.0,
+      "discount_percent": 8,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0H8Z2823Z?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61iU0+T-sbL._AC_SX300_SY300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:14:02.649859+00:00",
+      "price_history": [
+        {
+          "price": 440.02,
+          "original_price": 449.0,
+          "scraped_at": "2026-11-22T07:00:52.104870+00:00"
+        },
+        {
+          "price": 432.31,
+          "original_price": 449.0,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 424.59,
+          "original_price": 449.0,
+          "scraped_at": "2026-12-02T15:00:12.927092+00:00"
+        },
+        {
+          "price": 409.17,
+          "original_price": 449.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "01ff48864736",
       "title": "SONY WH-1000XM6 Vlaggenschip Noise Cancelling Over-Ear Draadloze Bluetooth Hoofdtelefoon, Handtekening Hi-Res Geluid, Comfort, Opvouwbaar Ontwerp, Duurzame Etui, 30 HR Batterij – Sandstone",
       "price": 287.57,
@@ -4595,6 +5048,58 @@
       "auto_approved": true
     },
     {
+      "id": "36374135c59b",
+      "title": "Xiaomi Redmi 15C - Smartphone de 4 + 256GB, Ment Verde, Écran de 6.9\" 120Hz, MediaTek Helio G81-Ultr, Caméra Photo de 50MP, 6000mAh, Batterie chargée Non Incluse",
+      "price": 165.11,
+      "original_price": 184.99,
+      "discount_percent": 10,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FJMBN92K?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71naTvguoGL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:08:28.072219+00:00",
+      "price_history": [
+        {
+          "price": 173.3,
+          "original_price": null,
+          "scraped_at": "2026-10-21T18:00:40.301612+00:00"
+        },
+        {
+          "price": 170.41,
+          "original_price": 189.99,
+          "scraped_at": "2026-10-27T07:00:21.313881+00:00"
+        },
+        {
+          "price": 167.52,
+          "original_price": 189.99,
+          "scraped_at": "2026-11-01T11:00:52.430853+00:00"
+        },
+        {
+          "price": 171.85,
+          "original_price": 184.99,
+          "scraped_at": "2026-11-10T19:00:17.592626+00:00"
+        },
+        {
+          "price": 169.25,
+          "original_price": 184.99,
+          "scraped_at": "2026-11-16T15:00:20.496819+00:00"
+        },
+        {
+          "price": 166.65,
+          "original_price": 184.99,
+          "scraped_at": "2026-11-26T19:00:42.959174+00:00"
+        },
+        {
+          "price": 165.11,
+          "original_price": 184.99,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "bd4e40c66d63",
       "title": "Beats 360 — over-ear koptelefoon met verwisselbare kussens, zweet- en waterbestendigheid en ruisonderdrukking — zachtblauw met zachtblauwe kussens van hoogwaardig gebreid textiel",
       "price": 267.5,
@@ -4619,6 +5124,73 @@
         }
       ],
       "approved_at": "07-12-2026 13:02",
+      "auto_approved": true
+    },
+    {
+      "id": "649430455a08",
+      "title": "Sennheiser Gesloten professionele studio-hoofdtelefoon, 3 m spiraalkabel inbegrepen, opname-oorkussens en draagtas",
+      "price": 344.64,
+      "original_price": 378.4,
+      "discount_percent": 8,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GN4RTJ7D?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71nDFdSCuCL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:13:43.031559+00:00",
+      "price_history": [
+        {
+          "price": 340.16,
+          "original_price": 354.33,
+          "scraped_at": "2026-08-23T06:00:37.342923+00:00"
+        },
+        {
+          "price": 329.53,
+          "original_price": 354.33,
+          "scraped_at": "2026-08-28T14:00:21.047320+00:00"
+        },
+        {
+          "price": 332.78,
+          "original_price": 354.02,
+          "scraped_at": "2026-09-02T14:00:35.958818+00:00"
+        },
+        {
+          "price": 325.05,
+          "original_price": 354.02,
+          "scraped_at": "2026-09-07T18:00:58.726442+00:00"
+        },
+        {
+          "price": 339.17,
+          "original_price": 353.3,
+          "scraped_at": "2026-09-20T18:00:59.350653+00:00"
+        },
+        {
+          "price": 331.31,
+          "original_price": 351.91,
+          "scraped_at": "2026-09-26T06:00:56.686738+00:00"
+        },
+        {
+          "price": 335.57,
+          "original_price": 362.34,
+          "scraped_at": "2026-10-29T07:01:04.315793+00:00"
+        },
+        {
+          "price": 329.16,
+          "original_price": 363.0,
+          "scraped_at": "2026-11-19T19:00:20.924636+00:00"
+        },
+        {
+          "price": 335.49,
+          "original_price": 377.75,
+          "scraped_at": "2026-12-02T15:00:12.927092+00:00"
+        },
+        {
+          "price": 344.64,
+          "original_price": 378.4,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -5548,6 +6120,38 @@
       "auto_approved": true
     },
     {
+      "id": "23bb3742020f",
+      "title": "SAMSUNG X135 GALAXY TAB A11 (4G - 8.7'' - 4/64GB) GREY",
+      "price": 165.75,
+      "original_price": 175.0,
+      "discount_percent": 5,
+      "category": "tablets",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0G2RPRM6Q?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/51oXZ4EeQmL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:05:27.845062+00:00",
+      "price_history": [
+        {
+          "price": 156.55,
+          "original_price": 164.79,
+          "scraped_at": "2026-08-17T10:00:23.134952+00:00"
+        },
+        {
+          "price": 156.74,
+          "original_price": 164.99,
+          "scraped_at": "2026-10-15T14:00:19.620751+00:00"
+        },
+        {
+          "price": 165.75,
+          "original_price": 175.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
       "id": "3f89bdf37082",
       "title": "Redmi A7 Pro 4+64 Palm Green (No power adapter included)",
       "price": 130.4,
@@ -5748,6 +6352,93 @@
         }
       ],
       "approved_at": "03-12-2026 20:24",
+      "auto_approved": true
+    },
+    {
+      "id": "886554f40590",
+      "title": "Audio-Technica ATH-M20X Professionele Monitorkoptelefoon Zwart",
+      "price": 52.47,
+      "original_price": 55.0,
+      "discount_percent": 4,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B00HVLUR18?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71JIDNo+GqL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:12:18.844477+00:00",
+      "price_history": [
+        {
+          "price": 51.03,
+          "original_price": 199.0,
+          "scraped_at": "2026-07-22T10:00:48.747183+00:00"
+        },
+        {
+          "price": 50.06,
+          "original_price": 55.0,
+          "scraped_at": "2026-07-28T06:00:54.420285+00:00"
+        },
+        {
+          "price": 50.01,
+          "original_price": 55.0,
+          "scraped_at": "2026-09-01T18:00:20.553307+00:00"
+        },
+        {
+          "price": 51.9,
+          "original_price": 55.0,
+          "scraped_at": "2026-09-17T10:00:50.848419+00:00"
+        },
+        {
+          "price": 52.47,
+          "original_price": 55.0,
+          "scraped_at": "2026-09-24T14:00:54.619492+00:00"
+        },
+        {
+          "price": 51.66,
+          "original_price": 55.0,
+          "scraped_at": "2026-09-29T18:00:53.483688+00:00"
+        },
+        {
+          "price": 50.83,
+          "original_price": 55.0,
+          "scraped_at": "2026-10-04T18:00:55.208513+00:00"
+        },
+        {
+          "price": 50.01,
+          "original_price": 55.0,
+          "scraped_at": "2026-10-10T06:01:04.522427+00:00"
+        },
+        {
+          "price": 51.62,
+          "original_price": 55.0,
+          "scraped_at": "2026-10-19T10:00:26.909287+00:00"
+        },
+        {
+          "price": 51.9,
+          "original_price": 55.0,
+          "scraped_at": "2026-10-26T07:01:15.632419+00:00"
+        },
+        {
+          "price": 51.11,
+          "original_price": 55.0,
+          "scraped_at": "2026-10-31T11:00:57.443036+00:00"
+        },
+        {
+          "price": 51.34,
+          "original_price": 55.0,
+          "scraped_at": "2026-11-05T15:00:17.269686+00:00"
+        },
+        {
+          "price": 50.83,
+          "original_price": 55.0,
+          "scraped_at": "2026-11-22T07:00:52.104870+00:00"
+        },
+        {
+          "price": 52.47,
+          "original_price": 55.0,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -6471,6 +7162,194 @@
       "image": "https://m.media-amazon.com/images/I/61ycOcd0zdL._AC_SY300_SX300_QL70_ML2_.jpg",
       "found_at": "2026-12-03T19:04:33.479674+00:00",
       "approved_at": "03-12-2026 20:24",
+      "auto_approved": true
+    },
+    {
+      "id": "c2ed45506348",
+      "title": "\"iiyama ProLite XB2797HSU-W1 68,6cm (27\"\") FHD IPS 16:9 120 Hz Monitor\"",
+      "price": 120.03,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "tv",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0FVXJDHGH?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/61RsNDjFNDL._AC_SX300_SY300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:34:40.621154+00:00",
+      "price_history": [
+        {
+          "price": 123.08,
+          "original_price": null,
+          "scraped_at": "2026-11-30T19:00:10.561696+00:00"
+        },
+        {
+          "price": 120.03,
+          "original_price": null,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
+      "id": "ea661c9519e9",
+      "title": "Dell S2425H 24\" Full HD (1920x1080) Monitor, 100Hz, IPS, 4ms, 99% sRGB, Ingebouwde Luidsprekers, Ultradunne Bezel, 2x HDMI, 3 Jaar Garantie, Wit",
+      "price": 111.75,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "tv",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0CZ6G8WN7?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71R7eFQ9Z3L._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:31:36.531345+00:00",
+      "price_history": [
+        {
+          "price": 109.3,
+          "original_price": null,
+          "scraped_at": "2026-03-09T15:00:20.842081+00:00"
+        },
+        {
+          "price": 112.9,
+          "original_price": null,
+          "scraped_at": "2026-03-18T19:00:29.314956+00:00"
+        },
+        {
+          "price": 104.88,
+          "original_price": null,
+          "scraped_at": "2026-06-04T06:00:36.332833+00:00"
+        },
+        {
+          "price": 106.86,
+          "original_price": 119.99,
+          "scraped_at": "2026-06-09T10:00:26.758164+00:00"
+        },
+        {
+          "price": 106.47,
+          "original_price": null,
+          "scraped_at": "2026-06-14T14:01:31.256386+00:00"
+        },
+        {
+          "price": 107.26,
+          "original_price": null,
+          "scraped_at": "2026-06-19T18:01:56.697658+00:00"
+        },
+        {
+          "price": 114.0,
+          "original_price": null,
+          "scraped_at": "2026-10-25T07:00:39.480672+00:00"
+        },
+        {
+          "price": 102.88,
+          "original_price": null,
+          "scraped_at": "2026-11-20T19:00:12.764998+00:00"
+        },
+        {
+          "price": 111.75,
+          "original_price": null,
+          "scraped_at": "2026-12-01T19:00:16.208716+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
+      "id": "3583d10a49a2",
+      "title": "Google Pixel 9 - ontgrendeld Android-smartphone met Gemini, geavanceerde camera, 24-uurs batterij en 6,3-inch Actua-scherm - porselein, 256 GB",
+      "price": 409.68,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0D7V1TPMC?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/51SCQQ60fzL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:10:50.734703+00:00",
+      "price_history": [
+        {
+          "price": 449.84,
+          "original_price": null,
+          "scraped_at": "2026-11-28T07:00:20.951912+00:00"
+        },
+        {
+          "price": 409.68,
+          "original_price": null,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
+      "id": "9f08133c5389",
+      "title": "nubia Air Pro 5G Smartphone Prime Black, 8 + 512 GB, 6,77 inch AMOLED",
+      "price": 305.4,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GX1M1SQV?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71ZGgzdrMCL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:10:08.565323+00:00",
+      "price_history": [
+        {
+          "price": 333.8,
+          "original_price": null,
+          "scraped_at": "2026-11-08T15:00:26.024682+00:00"
+        },
+        {
+          "price": 313.29,
+          "original_price": null,
+          "scraped_at": "2026-11-22T07:00:52.104870+00:00"
+        },
+        {
+          "price": 316.91,
+          "original_price": 406.22,
+          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
+        },
+        {
+          "price": 311.16,
+          "original_price": null,
+          "scraped_at": "2026-12-02T15:00:12.927092+00:00"
+        },
+        {
+          "price": 305.4,
+          "original_price": null,
+          "scraped_at": "2026-12-07T19:00:10.618140+00:00"
+        }
+      ],
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
+      "id": "65f36d4fa7e8",
+      "title": "nubia ZTE Neo 5 GT 5G Gaming Smartphone met IA, 8GB + 256GB, Obsidiaanzwart",
+      "price": 305.07,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0GX1PJB9S?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/71oZlWWAoqL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:09:52.855357+00:00",
+      "approved_at": "07-12-2026 20:45",
+      "auto_approved": true
+    },
+    {
+      "id": "4c4f10909726",
+      "title": "Motorola Edge 60 Fusion Smartphone (robuust 6,67 inch POLED-display dankzij Corning Gorilla Glass 7i, robuust, 50MP camera met Moto-AI, 8/256GB, 5100mAh) Pantone Zephyr incl",
+      "price": 288.99,
+      "original_price": null,
+      "discount_percent": 0,
+      "category": "smartphones",
+      "source": "Amazon RetourDeals",
+      "condition": "Retour",
+      "url": "https://www.amazon.nl/dp/B0DYP621DT?tag=dealtracke0e6-21",
+      "image": "https://m.media-amazon.com/images/I/91VXQqRSvJL._AC_SY300_SX300_QL70_ML2_.jpg",
+      "found_at": "2026-12-07T19:08:53.630322+00:00",
+      "approved_at": "07-12-2026 20:45",
       "auto_approved": true
     },
     {
@@ -9831,36 +10710,6 @@
         }
       ],
       "approved_at": "04-12-2026 08:49",
-      "auto_approved": true
-    },
-    {
-      "id": "1bce8c2e9a4a",
-      "title": "TCL MOVETIME MT42X Smartwatch voor het hele gezin, smartwatch met GPS, onmiddellijke communicatie met kinderen via 4G, live lokalisatie, lange batterijduur, Sakura Pink",
-      "price": 143.4,
-      "original_price": null,
-      "discount_percent": 0,
-      "category": "wearables",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B09VH6TB34?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61SOHLs6ApL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-03T19:11:37.738010+00:00",
-      "approved_at": "03-12-2026 20:24",
-      "auto_approved": true
-    },
-    {
-      "id": "ec2985362be0",
-      "title": "GARMIN Forerunner 45S, Health Smartwatch, GPS Hardloophorloge, Uitgebreide Hardloopfuncties, Slank Design, Smartphonemeldingen",
-      "price": 136.83,
-      "original_price": null,
-      "discount_percent": 0,
-      "category": "smartphones",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B07PVVVXGB?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/51tdeDqfuWL._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-03T19:11:12.047037+00:00",
-      "approved_at": "03-12-2026 20:24",
       "auto_approved": true
     }
   ]
