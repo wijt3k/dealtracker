@@ -1,22 +1,7 @@
 {
-  "updated_at": "2026-12-09T07:38:35.159696+00:00",
-  "total": 246,
+  "updated_at": "2026-12-09T07:39:07.735438+00:00",
+  "total": 192,
   "deals": [
-    {
-      "id": "bb2e4cac9c14",
-      "title": "Apple iMac 24\" (2024) M4 (10/10) 16GB/256GB Blauw QWERTY",
-      "price": 1208.0,
-      "original_price": 1747.57,
-      "discount_percent": 30,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-imac-24-2024-m4-10-10-16gb-256gb-blauw-qwerty-r-22580",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2112235_ba546f48-ff61-46c2-abc2-7120daf7e3a4.jpg?v=1795786443",
-      "found_at": "2026-11-28T11:50:40.529091+00:00",
-      "approved_at": "28-11-2026 12:55",
-      "auto_approved": true
-    },
     {
       "id": "707d6d958989",
       "title": "SAMSUNG  RS90F66BETEF Family Hub -  Amerikaanse koelkast - breedte 91.2 cm - hoogte 178.4 cm - inhoud 614 l - NoFrost",
@@ -48,48 +33,6 @@
       "auto_approved": true
     },
     {
-      "id": "50975c27a729",
-      "title": "SAMSUNG QE65S99H - OLED 4K - OLED-tv - 65 inch - 2026",
-      "price": 2324.25,
-      "original_price": 3099.0,
-      "discount_percent": 25,
-      "category": "tv",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356203",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/740cc399a7266_ASSET_MMS_175786899-500x500.png",
-      "found_at": "2026-11-30T15:45:54.521908+00:00",
-      "price_history": [
-        {
-          "price": 1874.25,
-          "original_price": 2499.0,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        },
-        {
-          "price": 2324.25,
-          "original_price": 3099.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "8cce01470448",
-      "title": "SAMSUNG MRE85R85H - Ultra HD 4K - Micro RGB-tv - 85 inch - 2026",
-      "price": 2174.25,
-      "original_price": 2899.0,
-      "discount_percent": 25,
-      "category": "tv",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356256",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/c2eec0f52514b_ASSET_MMS_175789952-500x500.png",
-      "found_at": "2026-11-30T15:45:54.488660+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
       "id": "68094ebff4cc",
       "title": "Philips 273S1 27 inch home-monitor, FHD, USB-C Docking 65W PD, IPS, TUV Eye comfort, in hoogte verstelbaar, luidsprekers, flikkervrij (1920 x 1080, 300 cd/m², HDMI 1.4/DP 1.2/USB-C, RJ45)",
       "price": 88.05,
@@ -116,33 +59,6 @@
       "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=357764",
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/6b17e1ae04750_ASSET_MMS_175788368-500x500.png",
       "found_at": "2026-12-08T11:26:34.003264+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "368d9135530c",
-      "title": "MIELE WTD 160 WCS -  Was-droogcombinatie - 8 kg + 5 kg - 1500 rpm - 71 dB",
-      "price": 1386.75,
-      "original_price": 1849.0,
-      "discount_percent": 25,
-      "category": "elektronica",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356313",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/46d534d006869_ASSET_MMS_80754072-500x500.png",
-      "found_at": "2026-11-30T19:21:35.550883+00:00",
-      "price_history": [
-        {
-          "price": 1049.25,
-          "original_price": 1399.0,
-          "scraped_at": "2026-11-30T19:00:10.561696+00:00"
-        },
-        {
-          "price": 1386.75,
-          "original_price": 1849.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
       "approved_at": "08-12-2026 12:32",
       "auto_approved": true
     },
@@ -252,33 +168,6 @@
       "auto_approved": true
     },
     {
-      "id": "9617c81c5853",
-      "title": "MIELE WWJ 880 WCS PowerWash TwinDos -  Wasmachine Voorlader - 9 kg - 1600 rpm - 68 dB - automatisch doseren",
-      "price": 1161.75,
-      "original_price": 1549.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356734",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/a4ce9f944e82f_ASSET_MMS_148450773-500x500.png",
-      "found_at": "2026-12-03T15:57:14.790249+00:00",
-      "price_history": [
-        {
-          "price": 1349.25,
-          "original_price": 1799.0,
-          "scraped_at": "2026-12-03T15:00:13.109703+00:00"
-        },
-        {
-          "price": 1161.75,
-          "original_price": 1549.0,
-          "scraped_at": "2026-12-04T11:00:08.948536+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
       "id": "e3742aa30d6d",
       "title": "ETNA FI590RVS - Fornuis - Inductie 3-fasen (Perilex) - breedte 90 cm",
       "price": 1144.5,
@@ -363,53 +252,6 @@
       "auto_approved": true
     },
     {
-      "id": "5335b3c2ddbb",
-      "title": "HISENSE 85Q7S PRO - Ultra HD 4K - QLED-tv - 85 inch - 2026",
-      "price": 1124.25,
-      "original_price": 1499.0,
-      "discount_percent": 25,
-      "category": "tv",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356208",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/849d128129758_ASSET_MMS_183686044-500x500.png",
-      "found_at": "2026-11-30T15:45:54.517548+00:00",
-      "price_history": [
-        {
-          "price": 899.25,
-          "original_price": 1199.0,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        },
-        {
-          "price": 1349.25,
-          "original_price": 1799.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        },
-        {
-          "price": 1124.25,
-          "original_price": 1499.0,
-          "scraped_at": "2026-12-04T11:00:08.948536+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "bd3b8d7ccd86",
-      "title": "Apple iMac 24\" (2024) M4 (10/10) 16GB/256GB Blauw QWERTY",
-      "price": 1363.0,
-      "original_price": 1747.57,
-      "discount_percent": 22,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-imac-24-2024-m4-10-10-16gb-256gb-blauw-qwerty-r-22579",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2112235_b0f6d547-a35a-47c1-994b-9fab45fe2ed0.jpg?v=1795786443",
-      "found_at": "2026-11-28T11:50:40.528986+00:00",
-      "approved_at": "28-11-2026 12:55",
-      "auto_approved": true
-    },
-    {
       "id": "e2fbcd4aa2d9",
       "title": "Apple 13 inch MacBook Air M5-chip met 10‑Core CPU en 8‑Core GPU: Gemaakt voor AI, 13,6 inch Liquid Retina-display, 16 GB centraal geheugen, 512 GB SSD, 12MP Center Stage-camera, Touch ID; Sterrenlicht",
       "price": 952.3,
@@ -422,21 +264,6 @@
       "image": "https://m.media-amazon.com/images/I/71Gk4A6atCL._AC_SX342_SY445_QL70_ML2_.jpg",
       "found_at": "2026-12-07T15:02:18.662617+00:00",
       "approved_at": "07-12-2026 17:04",
-      "auto_approved": true
-    },
-    {
-      "id": "6fdc94ffca41",
-      "title": "AEG TB6SM261FB",
-      "price": 349.0,
-      "original_price": 583.0,
-      "discount_percent": 40,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/aeg-tb6sm261fb-r-22291",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2151479.jpg?v=1795429133",
-      "found_at": "2026-11-23T19:24:29.246518+00:00",
-      "approved_at": "23-11-2026 20:29",
       "auto_approved": true
     },
     {
@@ -647,53 +474,6 @@
       "auto_approved": true
     },
     {
-      "id": "58236e7d1741",
-      "title": "HISENSE  RS818N4IFD -  Amerikaanse koelkast - breedte 91 cm - hoogte 179 cm - inhoud 632 l - NoFrost",
-      "price": 944.25,
-      "original_price": 1259.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356249",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/3abf524aa962f_ASSET_MMS_182211952-500x500.png",
-      "found_at": "2026-11-30T15:45:54.494158+00:00",
-      "price_history": [
-        {
-          "price": 749.25,
-          "original_price": 999.0,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        },
-        {
-          "price": 1124.25,
-          "original_price": 1499.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        },
-        {
-          "price": 944.25,
-          "original_price": 1259.0,
-          "scraped_at": "2026-12-04T11:00:08.948536+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "4078d662e85d",
-      "title": "Lenovo Idea Tab Plus, 2.5K 12.1\" 144Hz, Mediatek Dimenity 6400-processor, 8 GB RAM, 256 GB geheugen, WiFi 5, tablet Android 15, Lenovo Tab Pen inbegrepen - wolkengrijs",
-      "price": 252.76,
-      "original_price": 439.62,
-      "discount_percent": 42,
-      "category": "tablets",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0FV8SD6R3?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/6114zw3iIXL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "found_at": "2026-12-05T07:05:41.974662+00:00",
-      "approved_at": "05-12-2026 08:23",
-      "auto_approved": true
-    },
-    {
       "id": "462bbad29a4a",
       "title": "SAMSUNG  RB53DG706AS9EF -  Koel-vriescombinatie - breedte 75.9 cm - hoogte 203 cm - inhoud 538 l - NoFrost",
       "price": 936.75,
@@ -769,120 +549,6 @@
       "auto_approved": true
     },
     {
-      "id": "3f2671744ced",
-      "title": "AEG AP81A25COM 8000 ULTIMATE",
-      "price": 274.0,
-      "original_price": 457.0,
-      "discount_percent": 40,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/aeg-ap81a25com-8000-ultimate-r-22228",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1774642_6f002059-b022-4c9d-9915-ae5734688a39.jpg?v=1794907149",
-      "found_at": "2026-11-18T07:39:31.333110+00:00",
-      "approved_at": "18-11-2026 08:44",
-      "auto_approved": true
-    },
-    {
-      "id": "d73632a898ab",
-      "title": "BOSCH  KGN492IAF -  Koel-vriescombinatie - breedte 70 cm - hoogte 203 cm - inhoud 440 l - NoFrost",
-      "price": 884.25,
-      "original_price": 1179.0,
-      "discount_percent": 25,
-      "category": "elektronica",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356308",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/9e6f18d48adbe_ASSET_MMS_152399575-500x500.png",
-      "found_at": "2026-11-30T15:45:54.449922+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "7f6172d7cba5",
-      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
-      "price": 306.0,
-      "original_price": 499.56,
-      "discount_percent": 38,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-r-22072",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_8bbb1fd4-4286-4650-aa77-77674fce8d3f.jpg?v=1794297987",
-      "found_at": "2026-11-26T11:19:09.548235+00:00",
-      "price_history": [
-        {
-          "price": 369.0,
-          "original_price": 450.11,
-          "scraped_at": "2026-11-12T11:00:18.867039+00:00"
-        },
-        {
-          "price": 355.0,
-          "original_price": 450.11,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 328.0,
-          "original_price": 450.11,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 306.0,
-          "original_price": 499.56,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        }
-      ],
-      "approved_at": "26-11-2026 12:24",
-      "auto_approved": true
-    },
-    {
-      "id": "1e7fdf7040c7",
-      "title": "Apple Watch Series 10 42mm Zwart Sportband S/M",
-      "price": 339.0,
-      "original_price": 539.43,
-      "discount_percent": 37,
-      "category": "wearables",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-watch-series-10-42mm-zwart-sportband-s-m-r-22169",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2093467_a1a2faef-8e48-472d-817c-2be8b491405e.jpg?v=1794906921",
-      "found_at": "2026-12-02T11:30:29.154783+00:00",
-      "price_history": [
-        {
-          "price": 584.0,
-          "original_price": null,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 421.0,
-          "original_price": 462.17,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 407.0,
-          "original_price": 459.67,
-          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
-        },
-        {
-          "price": 360.0,
-          "original_price": 481.59,
-          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
-        },
-        {
-          "price": 367.0,
-          "original_price": 442.33,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 339.0,
-          "original_price": 539.43,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 12:35",
-      "auto_approved": true
-    },
-    {
       "id": "954626ae1650",
       "title": "SAMSUNG DV90DB7845GBU3 - Warmtepompdroger - 9 kg - 64 dB - Energielabel A",
       "price": 861.75,
@@ -894,21 +560,6 @@
       "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=357534",
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/4d8a840774d67_ASSET_MMS_158135711-500x500.png",
       "found_at": "2026-12-07T11:56:33.665800+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "e88980f6fe2a",
-      "title": "SAMSUNG DW60DG790I00U1 Waterjet Clean Inbouw vaatwasser - Volledig Geïntegreerd - 12 couverts - 43 dB(A) - Nisbreedte 60 cm",
-      "price": 861.75,
-      "original_price": 1149.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356164",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/ca4463ef80026_ASSET_MMS_152238398-500x500.png",
-      "found_at": "2026-11-30T15:46:09.116922+00:00",
       "approved_at": "08-12-2026 12:32",
       "auto_approved": true
     },
@@ -940,85 +591,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/02de86e04e964_ASSET_MMS_151416485-500x500.png",
       "found_at": "2026-12-05T15:13:50.145644+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "aea3db015370",
-      "title": "Apple Magic Keyboard iPad Pro 13 inch (2024) AZERTY Wit",
-      "price": 239.0,
-      "original_price": 400.8,
-      "discount_percent": 40,
-      "category": "tablets",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-magic-keyboard-ipad-pro-13-inch-2024-azerty-wit-r-21636",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2049380.jpg?v=1793109960",
-      "found_at": "2026-11-18T07:39:31.334424+00:00",
-      "price_history": [
-        {
-          "price": 367.0,
-          "original_price": 399.0,
-          "scraped_at": "2026-10-27T19:00:14.442171+00:00"
-        },
-        {
-          "price": 355.0,
-          "original_price": 385.2,
-          "scraped_at": "2026-11-02T07:00:56.549076+00:00"
-        },
-        {
-          "price": 311.0,
-          "original_price": 391.63,
-          "scraped_at": "2026-11-12T11:00:18.867039+00:00"
-        },
-        {
-          "price": 239.0,
-          "original_price": 400.8,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        }
-      ],
-      "approved_at": "18-11-2026 08:44",
-      "auto_approved": true
-    },
-    {
-      "id": "a1241769d876",
-      "title": "AEG AL51A3LDB ANIMAL 5000",
-      "price": 84.0,
-      "original_price": 168.0,
-      "discount_percent": 50,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/aeg-al51a3ldb-animal-5000-r-21963",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2153057.jpg?v=1794297789",
-      "found_at": "2026-12-02T11:30:29.152227+00:00",
-      "price_history": [
-        {
-          "price": 137.0,
-          "original_price": 149.83,
-          "scraped_at": "2026-11-12T11:00:18.867039+00:00"
-        },
-        {
-          "price": 132.0,
-          "original_price": 168.0,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 124.0,
-          "original_price": 168.0,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 114.0,
-          "original_price": 168.0,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        },
-        {
-          "price": 84.0,
-          "original_price": 168.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -1340,33 +912,6 @@
       "auto_approved": true
     },
     {
-      "id": "1f71d68c4ba1",
-      "title": "Apple iMac 24\" 2024 M4 10/10 16GB/256GB Zilver Nano QWERTY",
-      "price": 1724.0,
-      "original_price": 2036.55,
-      "discount_percent": 15,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-imac-24-2024-m4-10-10-16gb-256gb-zilver-nano-qwerty-r-22330",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2112208.jpg?v=1795429256",
-      "found_at": "2026-11-24T07:39:56.230902+00:00",
-      "price_history": [
-        {
-          "price": 1319.0,
-          "original_price": 1499.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 1724.0,
-          "original_price": 2036.55,
-          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
-        }
-      ],
-      "approved_at": "24-11-2026 08:45",
-      "auto_approved": true
-    },
-    {
       "id": "059c65a9efc0",
       "title": "SAMSUNG DV90DG6845LKU3 - Warmtepompdroger - 9 kg - 64 dB - Energielabel A",
       "price": 711.75,
@@ -1466,36 +1011,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/686c78b497b59_ASSET_MMS_158136354-500x500.png",
       "found_at": "2026-12-03T15:57:14.820525+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "4a5d65c9d425",
-      "title": "LG LG F4DR7006S1W Was-droogcombinatie",
-      "price": 711.75,
-      "original_price": 949.0,
-      "discount_percent": 25,
-      "category": "elektronica",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356149",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/b8ea014871f83_ASSET_MMS_107282736-500x500.png",
-      "found_at": "2026-11-30T15:46:09.129763+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "2dabdeedeaea",
-      "title": "AOC Q24P2Q",
-      "price": 182.0,
-      "original_price": 303.55,
-      "discount_percent": 40,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/aoc-q24p2q-r-22473",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1501603.jpg?v=1795786326",
-      "found_at": "2026-11-28T11:50:40.528796+00:00",
-      "approved_at": "28-11-2026 12:55",
       "auto_approved": true
     },
     {
@@ -1706,36 +1221,6 @@
       "auto_approved": true
     },
     {
-      "id": "f2af3903b00f",
-      "title": "Apple MacBook Pro 14 M5 Pro 15/16 24GB/1TB ZW AZERTY",
-      "price": 2325.0,
-      "original_price": 2643.0,
-      "discount_percent": 12,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-macbook-pro-14-m5-pro-15-16-24gb-1tb-zw-azerty-r-22333",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/231233756.jpg?v=1795429263",
-      "found_at": "2026-11-23T19:24:29.247879+00:00",
-      "approved_at": "23-11-2026 20:29",
-      "auto_approved": true
-    },
-    {
-      "id": "98542b658c8c",
-      "title": "Apple MacBook Pro 14 M5 16/1TB Zwart AZERTY",
-      "price": 1820.0,
-      "original_price": 2122.65,
-      "discount_percent": 14,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-macbook-pro-14-m5-16-1tb-zwart-azerty-r-22621",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2224525.jpg?v=1796035786",
-      "found_at": "2026-12-02T11:30:29.154064+00:00",
-      "approved_at": "02-12-2026 12:35",
-      "auto_approved": true
-    },
-    {
       "id": "022ec8051f6c",
       "title": "SIEMENS WQ35G2D7NL SpeedPack -  Warmtepompdroger - 8.0 kg - 61 dB - Energielabel C",
       "price": 651.75,
@@ -1747,48 +1232,6 @@
       "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=357522",
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/52feb6d4224b6_ASSET_MMS_184486242-500x500.png",
       "found_at": "2026-12-05T15:13:50.129787+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "0df3a477ea0e",
-      "title": "AEG LR9586BN4 AbsoluteCare -  Wasmachine Voorlader - 8 kg - 1600 rpm - 75 dB",
-      "price": 651.75,
-      "original_price": 869.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356165",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/cecf75118f3dd_ASSET_MMS_96969391-500x500.png",
-      "found_at": "2026-11-30T15:46:09.115962+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "20703a1f2510",
-      "title": "HISENSE  RB440N4AFA -  Koel-vriescombinatie - breedte 59.5 cm - hoogte 201.7 cm - inhoud 336 l - NoFrost",
-      "price": 639.75,
-      "original_price": 853.0,
-      "discount_percent": 25,
-      "category": "elektronica",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356276",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/00008bb00f224_ASSET_MMS_186913563-500x500.png",
-      "found_at": "2026-11-30T15:45:54.475081+00:00",
-      "price_history": [
-        {
-          "price": 524.25,
-          "original_price": 699.0,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        },
-        {
-          "price": 639.75,
-          "original_price": 853.0,
-          "scraped_at": "2026-12-04T11:00:08.948536+00:00"
-        }
-      ],
       "approved_at": "08-12-2026 12:32",
       "auto_approved": true
     },
@@ -1838,36 +1281,6 @@
       "auto_approved": true
     },
     {
-      "id": "b3ca2dfcaba5",
-      "title": "BOSCH WGG246ZWNL - Wasmachine - 9 kg - 1600 rpm - 73 dB",
-      "price": 636.75,
-      "original_price": 849.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356315",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/8b4ed78c0d3c0_ASSET_MMS_163867446-500x500.png",
-      "found_at": "2026-11-30T19:21:35.548994+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "83616b19e0d6",
-      "title": "AEG LR7694EUD4 7000 serie ProSteam - 74 dB Wasmachine (9 kg, 1400 rpm, A)",
-      "price": 636.75,
-      "original_price": 849.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356201",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/5a7e641b1ef5c_ASSET_MMS_158946743-500x500.png",
-      "found_at": "2026-11-30T15:45:54.523647+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
       "id": "5dc4c3b620be",
       "title": "BOSCH WNA13400NL -  Was-droogcombinatie - 8 kg + 5 kg - 1400 rpm - 70 dB",
       "price": 634.5,
@@ -1879,48 +1292,6 @@
       "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=357607",
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/6b142abdd18f7_ASSET_MMS_98553852-500x500.png",
       "found_at": "2026-12-05T19:41:49.553360+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "5cc617a978d9",
-      "title": "BOSCH WGG244FSNL i-DOS -  Wasmachine Voorlader - 9 kg - 1400 rpm - 70 dB - Automatisch doseren",
-      "price": 629.25,
-      "original_price": 839.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356182",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/cb2776dade502_ASSET_MMS_169951103-500x500.png",
-      "found_at": "2026-12-01T07:48:14.843457+00:00",
-      "price_history": [
-        {
-          "price": 524.25,
-          "original_price": 699.0,
-          "scraped_at": "2026-11-30T15:00:10.755303+00:00"
-        },
-        {
-          "price": 629.25,
-          "original_price": 839.0,
-          "scraped_at": "2026-12-02T07:00:16.672025+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "f28f6fa58dbf",
-      "title": "BOSCH SMU4ECS28E Inbouw vaatwasser - Onderbouw - 14 couverts - 42 dB(A)",
-      "price": 629.25,
-      "original_price": 839.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356198",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/3a4dc8afcd5ab_ASSET_MMS_149472609-500x500.png",
-      "found_at": "2026-11-30T15:45:54.526254+00:00",
       "approved_at": "08-12-2026 12:32",
       "auto_approved": true
     },
@@ -1955,21 +1326,6 @@
       "auto_approved": true
     },
     {
-      "id": "ea5e8698fcf1",
-      "title": "BOSCH SMS6ZCI11F Vaatwasser - Vrijstaand - 14 couverts - 40 dB(A)",
-      "price": 621.75,
-      "original_price": 829.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=357088",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/366c2d5833c38_ASSET_MMS_166490522-500x500.png",
-      "found_at": "2026-12-04T19:49:31.244686+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
       "id": "39d99d9064f0",
       "title": "EXTREMEGAMER OFFICE Edition 3 - AMD Ryzen 7 5700G - 16 GB - 1TB - Radeon™ RX Vega 8  - Win 11 Home",
       "price": 621.75,
@@ -1985,36 +1341,6 @@
       "auto_approved": true
     },
     {
-      "id": "f2a69e5bba93",
-      "title": "WHIRLPOOL W8I HP42 L",
-      "price": 617.25,
-      "original_price": 823.0,
-      "discount_percent": 25,
-      "category": "elektronica",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356144",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/955bad9f8cbc9_ASSET_MMS_114071233-500x500.png",
-      "found_at": "2026-11-30T15:46:09.134269+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "a58174148db1",
-      "title": "Acer Predator Orion 3000 665 I76061G",
-      "price": 1285.0,
-      "original_price": 1549.0,
-      "discount_percent": 17,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-predator-orion-3000-665-i76061g-r-22578",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2194110.jpg?v=1795786433",
-      "found_at": "2026-12-02T11:30:29.152140+00:00",
-      "approved_at": "02-12-2026 12:35",
-      "auto_approved": true
-    },
-    {
       "id": "65cba43435ad",
       "title": "BOSCH WGG244FSNL i-DOS -  Wasmachine Voorlader - 9 kg - 1400 rpm - 70 dB - Automatisch doseren",
       "price": 612.0,
@@ -2027,33 +1353,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/3db372667ac0b_ASSET_MMS_169951103-500x500.png",
       "found_at": "2026-12-06T19:02:03.167145+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "dee5940642e4",
-      "title": "Acer Chromebook Plus 514 CB514-6HT-3689 QWERTY",
-      "price": 337.0,
-      "original_price": 495.0,
-      "discount_percent": 31,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-chromebook-plus-514-cb514-6ht-3689-qwerty-r-22424",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2195397_c3b022e6-1f5b-44b2-9afc-afcbe8a1b7ad.jpg?v=1795429408",
-      "found_at": "2026-12-02T11:30:29.151682+00:00",
-      "price_history": [
-        {
-          "price": 371.0,
-          "original_price": 495.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 337.0,
-          "original_price": 495.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -2279,36 +1578,6 @@
       "auto_approved": true
     },
     {
-      "id": "f269b9271fd8",
-      "title": "LENOVO IdeaPad Slim 3 OLED 14IRH10 - 14 inch - Core™ i5-13420H - 16 GB - 512 GB - UHD Graphics",
-      "price": 584.25,
-      "original_price": 779.0,
-      "discount_percent": 25,
-      "category": "laptops",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356705",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/59eb223328f85_ASSET_MMS_156530238-500x500.png",
-      "found_at": "2026-12-03T15:57:14.799262+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "d433a2161e55",
-      "title": "ASUS Vivobook 15 X1504MA-BQ224 Laptop 15,6 inch Full HD, Intel Core 5 320, 8 GB RAM, 512 GB SSD, grafische kaart, zonder besturingssysteem, koud zilver, Spaans QWERTY-toetsenbord",
-      "price": 478.16,
-      "original_price": 656.13,
-      "discount_percent": 27,
-      "category": "laptops",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0HKJTVBM6?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/71J48fVmyKL._AC_SX300_SY300_QL70_ML2_.jpg",
-      "found_at": "2026-12-05T07:02:09.154416+00:00",
-      "approved_at": "05-12-2026 08:23",
-      "auto_approved": true
-    },
-    {
       "id": "a017f073fad8",
       "title": "BOSCH HLN39A050U - Fornuis - Inductie 2-fasen (Perilex) - Breedte 60 cm",
       "price": 576.75,
@@ -2351,21 +1620,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/6b142186e5859_ASSET_MMS_141324132-500x500.png",
       "found_at": "2026-12-07T15:58:09.255742+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "3fe6db52756a",
-      "title": "Apple iPhone 15 128GB Roze",
-      "price": 460.0,
-      "original_price": 633.51,
-      "discount_percent": 27,
-      "category": "smartphones",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-iphone-15-128gb-roze-r-22717",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1968942_2440f6b2-e548-41b1-82a0-8ec4912920d7.jpg?v=1796115796",
-      "found_at": "2026-12-05T07:19:05.359368+00:00",
-      "approved_at": "05-12-2026 08:23",
       "auto_approved": true
     },
     {
@@ -2437,21 +1691,6 @@
           "scraped_at": "2026-12-04T11:00:08.948536+00:00"
         }
       ],
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "561ca21ac77b",
-      "title": "SAMSUNG QE65Q7F2AUXXN Q7F2 - QLED 4K - QLED-tv - 65 inch - 2025",
-      "price": 561.75,
-      "original_price": 749.0,
-      "discount_percent": 25,
-      "category": "tv",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356205",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/e2fa3c81930a5_ASSET_MMS_178602875-500x500.png",
-      "found_at": "2026-11-30T15:45:54.520203+00:00",
       "approved_at": "08-12-2026 12:32",
       "auto_approved": true
     },
@@ -2580,43 +1819,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/e7ba656070b1c_ASSET_MMS_180911422-500x500.png",
       "found_at": "2026-12-04T11:15:55.310875+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "4e5733323382",
-      "title": "Alecto DVM200M",
-      "price": 86.0,
-      "original_price": 146.39,
-      "discount_percent": 41,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/alecto-dvm200m-r-22191",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1891047_46673207-730f-433e-a8b5-f965f83ea3af.jpg?v=1794907009",
-      "found_at": "2026-11-25T19:47:33.935715+00:00",
-      "price_history": [
-        {
-          "price": 89.0,
-          "original_price": 143.14,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 69.0,
-          "original_price": 141.84,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 89.0,
-          "original_price": 143.06,
-          "scraped_at": "2026-11-20T07:00:36.808407+00:00"
-        },
-        {
-          "price": 86.0,
-          "original_price": 143.13,
-          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
-        }
-      ],
-      "approved_at": "25-11-2026 20:53",
       "auto_approved": true
     },
     {
@@ -2953,21 +2155,6 @@
       "auto_approved": true
     },
     {
-      "id": "0c29c2e57bc6",
-      "title": "AEG LF6284M ProSense -  Wasmachine Voorlader - 8 kg - 1400 rpm - 74 dB",
-      "price": 524.25,
-      "original_price": 699.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356175",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/04165d453dda7_ASSET_MMS_97393123-500x500.png",
-      "found_at": "2026-11-30T15:46:09.109464+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
       "id": "c3d5c20d9d35",
       "title": "BOSCH SMV4EAX23N Efficient Dry Inbouwvaatwasser - Volledig geïntegreerd - 13 couverts - 40 dB(A)",
       "price": 522.75,
@@ -3094,142 +2281,6 @@
       "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/c8b196a69610a_ASSET_MMS_181690537-500x500.png",
       "found_at": "2026-12-04T19:49:31.267055+00:00",
       "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "8b57247e75e1",
-      "title": "LG F4X5009THB - Wasmachine - 71 dB - A-40% Wasmachine (9 kg, 1400 rpm, A)",
-      "price": 509.25,
-      "original_price": 679.0,
-      "discount_percent": 25,
-      "category": "huishouden",
-      "source": "MediaMarkt Outlet",
-      "condition": "Outlet",
-      "url": "https://outlet.mediamarkt.nl/nl/index.php?route=product%2Fproduct&product_id=356185",
-      "image": "https://outlet.mediamarkt.nl/image/cache/catalog/product/3b03832fc4439_ASSET_MMS_168999788-500x500.png",
-      "found_at": "2026-11-30T15:45:54.534327+00:00",
-      "approved_at": "08-12-2026 12:32",
-      "auto_approved": true
-    },
-    {
-      "id": "04ca21d99fc3",
-      "title": "HUAWEI FreeBuds Pro 4 Headphones, Bluetooth-Headphones, Premium geluid, Stabiele & heldere gesprekken, Intelligent Dynamic ANC, Silver String Design, 33 uur van luisterplezier, iOS & Android, Groen",
-      "price": 114.74,
-      "original_price": 186.24,
-      "discount_percent": 38,
-      "category": "audio",
-      "source": "Amazon RetourDeals",
-      "condition": "Retour",
-      "url": "https://www.amazon.nl/dp/B0DQ8G1ZYP?tag=dealtracke0e6-21",
-      "image": "https://m.media-amazon.com/images/I/61jsGW1kb3L._AC_SY300_SX300_QL70_ML2_.jpg",
-      "found_at": "2026-12-05T07:14:54.824869+00:00",
-      "price_history": [
-        {
-          "price": 96.87,
-          "original_price": 165.26,
-          "scraped_at": "2026-10-19T06:00:32.541569+00:00"
-        },
-        {
-          "price": 114.74,
-          "original_price": 186.24,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "05-12-2026 08:23",
-      "auto_approved": true
-    },
-    {
-      "id": "063dabaadfc9",
-      "title": "AEG AL51C2SW CLEAN 5000",
-      "price": 81.0,
-      "original_price": 135.0,
-      "discount_percent": 40,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/aeg-al51c2sw-clean-5000-r-22182",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/873451925.jpg?v=1794906975",
-      "found_at": "2026-12-02T11:30:29.152312+00:00",
-      "price_history": [
-        {
-          "price": 88.0,
-          "original_price": 129.22,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 94.0,
-          "original_price": 130.74,
-          "scraped_at": "2026-11-19T07:00:30.369880+00:00"
-        },
-        {
-          "price": 91.0,
-          "original_price": 125.68,
-          "scraped_at": "2026-11-23T07:00:29.381991+00:00"
-        },
-        {
-          "price": 86.0,
-          "original_price": 129.76,
-          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
-        },
-        {
-          "price": 85.0,
-          "original_price": 127.65,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        },
-        {
-          "price": 86.0,
-          "original_price": 123.67,
-          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
-        },
-        {
-          "price": 80.0,
-          "original_price": 123.74,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 81.0,
-          "original_price": 135.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 12:35",
-      "auto_approved": true
-    },
-    {
-      "id": "e0db7d13f95d",
-      "title": "Apple iPad Mini 7 (2024) 128GB Wifi + 5G Paars",
-      "price": 702.0,
-      "original_price": 896.9,
-      "discount_percent": 21,
-      "category": "tablets",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-ipad-mini-7-2024-128gb-wifi-5g-paars-r-22336",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2107013.jpg?v=1795429271",
-      "found_at": "2026-12-02T11:30:29.153620+00:00",
-      "price_history": [
-        {
-          "price": 548.0,
-          "original_price": 669.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 780.0,
-          "original_price": 915.61,
-          "scraped_at": "2026-11-24T07:00:36.248209+00:00"
-        },
-        {
-          "price": 728.0,
-          "original_price": 880.33,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        },
-        {
-          "price": 702.0,
-          "original_price": 896.9,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        }
-      ],
-      "approved_at": "02-12-2026 12:35",
       "auto_approved": true
     },
     {
@@ -4163,436 +3214,6 @@
       "approved_at": "08-12-2026 16:25",
       "auto_approved": true,
       "refreshed_at": "2026-12-07T12:02:22.361590+00:00"
-    },
-    {
-      "id": "b8f9db59698a",
-      "title": "Apple Magic Keyboard iPad Air 13 inch (2026/2025/2024) AZERTY Wit",
-      "price": 219.0,
-      "original_price": 390.13,
-      "discount_percent": 43,
-      "category": "tablets",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-magic-keyboard-ipad-air-13-inch-2026-2025-2024-azerty-wit-r-21985",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2147495_6537fc71-72d7-4c51-8f0f-2c032c4986fd.jpg?v=1793959210",
-      "found_at": "2026-11-27T07:29:21.506996+00:00",
-      "price_history": [
-        {
-          "price": 305.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-18T07:01:34.035239+00:00"
-        },
-        {
-          "price": 302.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-18T11:00:16.465833+00:00"
-        },
-        {
-          "price": 298.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-19T11:00:20.103724+00:00"
-        },
-        {
-          "price": 295.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-20T11:00:21.190400+00:00"
-        },
-        {
-          "price": 291.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-21T11:00:14.564510+00:00"
-        },
-        {
-          "price": 288.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-22T11:00:12.649837+00:00"
-        },
-        {
-          "price": 284.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-23T11:00:18.577506+00:00"
-        },
-        {
-          "price": 281.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-24T11:00:23.871963+00:00"
-        },
-        {
-          "price": 278.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
-        },
-        {
-          "price": 274.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        },
-        {
-          "price": 267.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
-        },
-        {
-          "price": 260.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 233.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 219.0,
-          "original_price": 390.13,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "1e3080e32417",
-      "title": "Apple iPad Mini 7 (2024) 128GB Wifi Space Gray",
-      "price": 494.0,
-      "original_price": 692.33,
-      "discount_percent": 28,
-      "category": "tablets",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-ipad-mini-7-2024-128gb-wifi-space-gray-r-22624",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2106919_2bfd6445-cf19-4ded-8175-7abdd4a0f80e.jpg?v=1795786512",
-      "found_at": "2026-12-05T07:19:05.359314+00:00",
-      "price_history": [
-        {
-          "price": 529.0,
-          "original_price": 621.89,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 515.0,
-          "original_price": 670.74,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 494.0,
-          "original_price": 692.33,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "ba5221d689ee",
-      "title": "Acer Aspire Go 15 AG15-42P-R2GG QWERTY",
-      "price": 398.0,
-      "original_price": 546.0,
-      "discount_percent": 27,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-aspire-go-15-ag15-42p-r2gg-qwerty-r-22332",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180562.jpg?v=1795429258",
-      "found_at": "2026-12-05T07:19:05.357021+00:00",
-      "price_history": [
-        {
-          "price": 447.0,
-          "original_price": 546.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 407.0,
-          "original_price": 546.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 398.0,
-          "original_price": 546.0,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "a5d9cd694767",
-      "title": "American Tourister Soundbox Spinner 77 cm TSA Exp Golden Yel",
-      "price": 102.0,
-      "original_price": 168.67,
-      "discount_percent": 39,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/american-tourister-soundbox-spinner-77-cm-tsa-exp-golden-yel-r-22584",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1019739.jpg?v=1795786445",
-      "found_at": "2026-12-02T11:30:29.152761+00:00",
-      "price_history": [
-        {
-          "price": 111.0,
-          "original_price": 165.74,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 105.0,
-          "original_price": 165.74,
-          "scraped_at": "2026-11-28T19:00:29.392529+00:00"
-        },
-        {
-          "price": 106.0,
-          "original_price": 168.03,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 102.0,
-          "original_price": 168.67,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "6257f220428c",
-      "title": "Acer Connect X6E 5G Router",
-      "price": 170.0,
-      "original_price": 252.36,
-      "discount_percent": 32,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-connect-x6e-5g-router-r-22482",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2046439_0a14cb6d-3446-421a-88f3-b442d5ff1d01.jpg?v=1795511379",
-      "found_at": "2026-12-05T07:19:05.357534+00:00",
-      "price_history": [
-        {
-          "price": 202.0,
-          "original_price": 230.0,
-          "scraped_at": "2026-11-24T15:00:19.842626+00:00"
-        },
-        {
-          "price": 167.0,
-          "original_price": 239.25,
-          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
-        },
-        {
-          "price": 169.0,
-          "original_price": 234.96,
-          "scraped_at": "2026-11-27T11:00:19.270227+00:00"
-        },
-        {
-          "price": 165.0,
-          "original_price": 237.67,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 161.0,
-          "original_price": 239.58,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 170.0,
-          "original_price": 252.36,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "8be410be78ac",
-      "title": "Apple AirPods Max 2 Sterrenlicht",
-      "price": 454.0,
-      "original_price": 587.72,
-      "discount_percent": 22,
-      "category": "audio",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-airpods-max-2-sterrenlicht-r-22718",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/1015233425_05c3eeb5-d386-446d-b363-65c95507a053.jpg?v=1796115797",
-      "found_at": "2026-12-05T07:19:05.358755+00:00",
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "7afc3f7fe61a",
-      "title": "Apple Magic Mouse (2024)",
-      "price": 57.0,
-      "original_price": 91.63,
-      "discount_percent": 37,
-      "category": "elektronica",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-magic-mouse-2024-r-22558",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2136384_0313d060-6358-4188-b07c-202478f7b2bd.jpg?v=1795786392",
-      "found_at": "2026-12-05T07:19:05.360085+00:00",
-      "price_history": [
-        {
-          "price": 59.0,
-          "original_price": 86.6,
-          "scraped_at": "2026-11-28T11:00:24.353532+00:00"
-        },
-        {
-          "price": 57.0,
-          "original_price": 91.63,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "32afaf6c62e4",
-      "title": "Apple AirPods 4 Active Noise Cancellation",
-      "price": 135.0,
-      "original_price": 182.31,
-      "discount_percent": 25,
-      "category": "audio",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-airpods-4-active-noise-cancellation-r-22490",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2092552_90e9905d-12a2-4b6f-9d45-b67732853a79.jpg?v=1796035707",
-      "found_at": "2026-12-05T07:19:05.358621+00:00",
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "1d6949ecf6eb",
-      "title": "Apple Magic Keyboard iPad Air 13 QWERTY Zwart",
-      "price": 286.0,
-      "original_price": 351.89,
-      "discount_percent": 18,
-      "category": "tablets",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/apple-magic-keyboard-ipad-air-13-qwerty-zwart-r-22697",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2231190.jpg?v=1796035839",
-      "found_at": "2026-12-05T07:19:05.359941+00:00",
-      "price_history": [
-        {
-          "price": 282.0,
-          "original_price": 354.47,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 286.0,
-          "original_price": 351.89,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "67336fdb784a",
-      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
-      "price": 406.73,
-      "original_price": 450.11,
-      "discount_percent": 9,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22320",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_aceb770b-61ca-4496-ad9e-77bd745ec0a2.jpg?v=1795429223",
-      "found_at": "2026-12-05T07:19:05.357234+00:00",
-      "price_history": [
-        {
-          "price": 324.0,
-          "original_price": 369.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 483.0,
-          "original_price": 549.0,
-          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
-        },
-        {
-          "price": 415.87,
-          "original_price": 549.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 406.73,
-          "original_price": 450.11,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "42b3dbb7616d",
-      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
-      "price": 408.51,
-      "original_price": 450.11,
-      "discount_percent": 9,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22295",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_ee8990b8-4bdf-486f-b69c-5a7172145fba.jpg?v=1795429141",
-      "found_at": "2026-12-05T07:19:05.357186+00:00",
-      "price_history": [
-        {
-          "price": 342.0,
-          "original_price": 389.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 483.0,
-          "original_price": 549.0,
-          "scraped_at": "2026-11-25T11:00:11.612751+00:00"
-        },
-        {
-          "price": 417.69,
-          "original_price": 549.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 408.51,
-          "original_price": 450.11,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
-    },
-    {
-      "id": "94964e3329a0",
-      "title": "Acer Chromebook Spin 314 CP314-2HN-C8RG QWERTY",
-      "price": 414.74,
-      "original_price": 450.11,
-      "discount_percent": 7,
-      "category": "laptops",
-      "source": "Stekkerstore",
-      "condition": "Outlet",
-      "url": "https://stekkerstore.com/products/acer-chromebook-spin-314-cp314-2hn-c8rg-qwerty-r-22352",
-      "image": "https://cdn.shopify.com/s/files/1/0719/8208/8458/files/2180595_6f268a02-e5cf-4e4d-a972-0b39b7845c07.jpg?v=1795429317",
-      "found_at": "2026-12-05T07:19:05.357285+00:00",
-      "price_history": [
-        {
-          "price": 351.0,
-          "original_price": 399.0,
-          "scraped_at": "2026-11-23T19:00:24.674520+00:00"
-        },
-        {
-          "price": 483.0,
-          "original_price": 549.0,
-          "scraped_at": "2026-11-26T11:00:34.812007+00:00"
-        },
-        {
-          "price": 424.06,
-          "original_price": 549.0,
-          "scraped_at": "2026-12-02T11:00:09.790146+00:00"
-        },
-        {
-          "price": 414.74,
-          "original_price": 450.11,
-          "scraped_at": "2026-12-05T07:00:19.056478+00:00"
-        }
-      ],
-      "approved_at": "08-12-2026 16:25",
-      "auto_approved": true
     },
     {
       "id": "46b3986f3c0c",
